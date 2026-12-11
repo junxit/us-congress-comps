@@ -1,11 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type="text/css" href="uslm.css"?><statuteCompilation xmlns="http://schemas.gpo.gov/xml/uslm" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:gpo="http://www.gpo.gov/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" style="-uslm-dtd:statute" xml:lang="en" xsi:schemaLocation="http://schemas.gpo.gov/xml/uslm https://www.govinfo.gov/schemas/xml/uslm/uslm-2.0.13.xsd">
     <meta style="-uslm-dtd:compilation-act-form">
         <dc:title>PITTMAN-ROBERTSON WILDLIFE RESTORATION ACT</dc:title>
-        <citableAs>Chapter 899, as amended</citableAs>
-        <citableAs>50 Stat. 917, as amended</citableAs>
         <citableAsShortTitle>PITTMAN-ROBERTSON WILDLIFE RESTORATION ACT</citableAsShortTitle>
-        <docNumber>ch899</docNumber>
-        <currentThroughPublicLaw>119–40</currentThroughPublicLaw>
+        <docNumber/>
         <dc:type>Statute Compilation</dc:type>
         <dc:creator>United States House of Representatives</dc:creator>
         <dc:creator>Office of the Legislative Counsel</dc:creator>
@@ -13,7 +10,7 @@
         <dc:language>EN</dc:language>
         <dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
         <processedBy>GPO Statute Compilations USLM converter, version 20240419</processedBy>
-        <processedDate>2025-12-05</processedDate>
+        <processedDate>2026-12-11</processedDate>
         <containsShortTitle>Pittman-Robertson Wildlife Restoration Act</containsShortTitle>
         <property role="fileId">3013</property>
         <congress>75</congress>
@@ -22,7 +19,7 @@
     <preface style="-uslm-dtd:compilation-act-form">
         <property role="compShortTitle" style="-uslm-dtd:comp-short-title">PITTMAN-ROBERTSON WILDLIFE RESTORATION ACT</property>
         <citationNote style="-uslm-dtd:public-law">[Chapter 899, Approved <date date="1937-09-02">Sept. 2, 1937</date>, <citableAs>50 Stat. 917</citableAs>]</citationNote>
-        <editionNote style="-uslm-dtd:updated-through-note">[As Amended Through <currentThroughPublicLaw>P.L. 119–40</currentThroughPublicLaw>, Enacted <date date="2025-11-25">November 25, 2025</date>]</editionNote>
+        <editionNote style="-uslm-dtd:updated-through-note">[As Amended Through <currentThroughPublicLaw>P.L. 119–155</currentThroughPublicLaw>, Enacted <date date="2026-12-03">December 3, 2026</date>]</editionNote>
         <explanationNote style="-uslm-dtd:explanatory-note"><b>[</b>Currency: This publication is a compilation of the text of Chapter 899 of the 75th Congress. It was last amended by the public law listed in the As Amended Through note above and below at the bottom of each page of the pdf version and reflects current law through the date of the enactment of the public law listed at https://www.govinfo.gov/app/collection/comps/<b>]</b></explanationNote>
         <explanationNote style="-uslm-dtd:explanatory-note"><b>[</b>Note: While this publication does  not represent an official version of any Federal statute, substantial efforts have been made to ensure the accuracy of its contents. The official version of Federal law is found in the United States Statutes at Large and in the United States Code. The legal effect to be given to the Statutes at Large and the United States Code is established by statute (1 U.S.C. 112, 204).<b>]</b></explanationNote>
     </preface>
@@ -302,7 +299,31 @@ Be it enacted by the Senate and House of Representatives of the United States of
                     <num style="-uslm-dtd:enum" value="2">(2) </num><content style="-uslm-dtd:text">A State shall provide an opportunity for public participation in the development of the comprehensive plan required under paragraph (1).</content>
                 </paragraph>
                 <paragraph identifier="/us/sComp/75/899/s4/e/3" style="-uslm-dtd:paragraph" styleType="OLC">
-                    <num style="-uslm-dtd:enum" value="3">(3) </num><content style="-uslm-dtd:text">If the Secretary finds that the comprehensive plan submitted by a State complies with paragraph (1), the Secretary shall approve the wildlife conservation and restoration program of the State and set aside from the apportionment to the State made pursuant to subsection (d), as redesignated an amount that shall not exceed 75 percent of the estimated cost of developing and implementing the program.</content>
+                    <num style="-uslm-dtd:enum" value="3">(3)</num><subparagraph class="inline" identifier="/us/sComp/75/899/s4/e/3/A" style="-uslm-dtd:subparagraph" styleType="OLC"><num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">If the Secretary finds that the comprehensive plan submitted by a State complies with paragraph (1), the Secretary, not later than 180 days after the date on which the State submitted the comprehensive plan, shall approve the wildlife conservation and restoration program of the State and set aside from the apportionment to the State made pursuant to subsection (d) an amount that shall not exceed 75 percent of the estimated cost of developing and implementing the program</content></subparagraph>
+                    <subparagraph class="leftIndentDecrease1" identifier="/us/sComp/75/899/s4/e/3/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="B">(B) </num><chapeau style="-uslm-dtd:text">Upon submission of a comprehensive plan by a State under paragraph (1), the Secretary shall—</chapeau>
+                        <clause class="leftIndentDecrease1" identifier="/us/sComp/75/899/s4/e/3/B/i" style="-uslm-dtd:clause" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="i">(i) </num><content style="-uslm-dtd:text">conditionally authorize the implementation of the wildlife conservation and restoration program of the State; and </content>
+                        </clause>
+                        <clause class="leftIndentDecrease1" identifier="/us/sComp/75/899/s4/e/3/B/ii" style="-uslm-dtd:clause" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="ii">(ii) </num><content style="-uslm-dtd:text">set aside amounts as described in subparagraph (A).</content>
+                        </clause>
+                    </subparagraph>
+                    <subparagraph class="leftIndentDecrease1" identifier="/us/sComp/75/899/s4/e/3/C" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="C">(C) </num><content style="-uslm-dtd:text">The Secretary, in consultation with the States, shall develop a process to ensure sufficient and timely review of comprehensive plans submitted by States under paragraph (1) and final approval of the wildlife conservation and restoration program of such States not later than 180 days after the date on which a State submits such a comprehensive plan.</content>
+                    </subparagraph>
+                    <subparagraph class="leftIndentDecrease1" identifier="/us/sComp/75/899/s4/e/3/D" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="D">(D) </num><chapeau style="-uslm-dtd:text">It is the intent of Congress that the Secretary prioritize—</chapeau>
+                        <clause class="leftIndentDecrease1" identifier="/us/sComp/75/899/s4/e/3/D/i" style="-uslm-dtd:clause" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="i">(i) </num><content style="-uslm-dtd:text">the timely review of comprehensive plans submitted by States under paragraph (1); and</content>
+                        </clause>
+                        <clause class="leftIndentDecrease1" identifier="/us/sComp/75/899/s4/e/3/D/ii" style="-uslm-dtd:clause" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="ii">(ii) </num><content style="-uslm-dtd:text">the approval of the wildlife conservation and restoration programs of such States.</content>
+                        </clause>
+                    </subparagraph>
+                    <subparagraph class="leftIndentDecrease1" identifier="/us/sComp/75/899/s4/e/3/E" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="E">(E) </num><content style="-uslm-dtd:text">Not later than June 1 of the year immediately following the year in which a State submits a comprehensive plan under paragraph (1), if the Secretary does not approve the wildlife conservation and restoration program of the State under subparagraph (A) within the time described in that subparagraph, the Secretary shall submit to the Chair and Ranking Member of the Committee on Natural Resources of the House of Representatives and the Committee on Environment and Public Works of the Senate a report on the status of such comprehensive plan, which shall include the reason why the wildlife conservation and restoration program was not so approved.</content>
+                    </subparagraph>
                 </paragraph>
                 <paragraph identifier="/us/sComp/75/899/s4/e/4" style="-uslm-dtd:paragraph" styleType="OLC">
                     <num style="-uslm-dtd:enum" value="4">(4)</num><subparagraph class="inline" identifier="/us/sComp/75/899/s4/e/4/A" style="-uslm-dtd:subparagraph" styleType="OLC"><num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">Except as provided in subparagraph (B), after the Secretary approves a State's wildlife conservation and restoration program, the Secretary may make payments on a project that is a segment of the State's wildlife conservation and restoration program as the project progresses. Such payments, including previous payments on the project, if any, shall not be more than the United States pro rata share of such project. The Secretary, under such regulations as he may prescribe, may advance funds representing the United States pro rata share of a project that is a segment of a wildlife conservation and restoration program, including funds to develop such program.</content></subparagraph>
