@@ -1,0 +1,863 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type="text/css" href="uslm.css"?><statuteCompilation xmlns="http://schemas.gpo.gov/xml/uslm" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:gpo="http://www.gpo.gov/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" style="-uslm-dtd:statute" xml:lang="en" xsi:schemaLocation="http://schemas.gpo.gov/xml/uslm https://www.govinfo.gov/schemas/xml/uslm/uslm-2.0.13.xsd">
+    <meta style="-uslm-dtd:compilation-act-form">
+        <dc:title>Veterans COMPACT Act of 2020</dc:title>
+        <citableAsShortTitle>Veterans COMPACT Act of 2020</citableAsShortTitle>
+        <docNumber/>
+        <dc:type>Statute Compilation</dc:type>
+        <dc:creator>United States House of Representatives</dc:creator>
+        <dc:creator>Office of the Legislative Counsel</dc:creator>
+        <dc:format>text/xml</dc:format>
+        <dc:language>EN</dc:language>
+        <dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+        <processedBy>GPO Statute Compilations USLM converter, version 20240419</processedBy>
+        <processedDate>2026-12-18</processedDate>
+        <containsShortTitle>Veterans COMPACT Act of 2020</containsShortTitle>
+        <containsShortTitle>Veterans Comprehensive Prevention, Access to Care, and Treatment Act of 2020</containsShortTitle>
+        <property role="fileId">18566</property>
+        <congress>116</congress>
+        <approvedDate>2020-12-05</approvedDate>
+    </meta>
+    <preface style="-uslm-dtd:compilation-act-form">
+        <property role="compShortTitle" style="-uslm-dtd:comp-short-title">Veterans COMPACT Act of 2020</property>
+        <citationNote style="-uslm-dtd:public-law">[(<citableAs>Public Law 116–214</citableAs>)]</citationNote>
+        <editionNote style="-uslm-dtd:updated-through-note">[As Amended Through <currentThroughPublicLaw>P.L. 119–163</currentThroughPublicLaw>, Enacted <date date="2026-12-12">December 12, 2026</date>]</editionNote>
+        <explanationNote style="-uslm-dtd:explanatory-note"><b>[</b>Currency: This publication is a compilation of the text of Public Law 116–214. It was last amended by the public law listed in the As Amended Through note above and below at the bottom of each page of the pdf version and reflects current law through the date of the enactment of the public law listed at https://www.govinfo.gov/app/collection/comps/<b>]</b></explanationNote>
+        <explanationNote style="-uslm-dtd:explanatory-note"><b>[</b>Note: While this publication does  not represent an official version of any Federal statute, substantial efforts have been made to ensure the accuracy of its contents. The official version of Federal law is found in the United States Statutes at Large and in the United States Code. The legal effect to be given to the Statutes at Large and the United States Code is established by statute (1 U.S.C. 112, 204).<b>]</b></explanationNote>
+    </preface>
+    <main style="-uslm-dtd:legis-body"><longTitle><docTitle style="-uslm-dtd:legis-type">AN ACT</docTitle><officialTitle style="-uslm-dtd:official-title">To make certain improvements relating to the transition of individuals to services from the Department of Veterans Affairs, suicide prevention for veterans, and care and services for women veterans, and for other purposes.</officialTitle></longTitle><enactingFormula style="-uslm-dtd:enacting-clause">
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+</enactingFormula>
+        <section identifier="/us/sComp/116/214/s1" style="-uslm-dtd:section" styleType="OLC">
+            <num style="-uslm-dtd:enum" value="1">SECTION 1. </num><heading style="-uslm-dtd:header">SHORT TITLE; TABLE OF CONTENTS. </heading>
+            <subsection identifier="/us/sComp/116/214/s1/a" style="-uslm-dtd:subsection" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="a">(a) </num><editorialNote role="uscRef" style="-uslm-dtd:usc-reference"><b>[</b><ref href="/us/usc/t38/s101">38 U.S.C. 101 note</ref><b>]</b> </editorialNote><heading style="-uslm-dtd:header">Short Title.—</heading><content style="-uslm-dtd:text">This Act may be cited as the “<shortTitle style="-uslm-dtd:quote">Veterans Comprehensive Prevention, Access to Care, and Treatment Act of 2020</shortTitle>” or the “<shortTitle style="-uslm-dtd:quote">Veterans COMPACT Act of 2020</shortTitle>”.</content>
+            </subsection>
+            <subsection identifier="/us/sComp/116/214/s1/b" style="-uslm-dtd:subsection" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="b">(b) </num><heading style="-uslm-dtd:header">Table of Contents.—</heading><content style="-uslm-dtd:text">The table of contents for this Act is as follows:<toc style="-uslm-dtd:toc">
+                <referenceItem role="section" style="-uslm-dtd:toc-entry"><designator>Sec. 1.</designator><label> Short title; table of contents.</label></referenceItem>
+                <groupItem>
+                    <referenceItem class="centered" role="title" style="-uslm-dtd:toc-entry"><designator>TITLE I—</designator><label>IMPROVEMENT OF TRANSITION OF INDIVIDUALS TO SERVICES FROM DEPARTMENT OF VETERANS AFFAIRS</label></referenceItem>
+                    <referenceItem role="section" style="-uslm-dtd:toc-entry"><designator>Sec. 101.</designator><label> Pilot program on information sharing between Department of Veterans Affairs and designated relatives and friends of veterans regarding assistance and benefits available to the veterans.</label></referenceItem>
+                    <referenceItem role="section" style="-uslm-dtd:toc-entry"><designator>Sec. 102.</designator><label> Annual report on Solid Start program of Department of Veterans Affairs.</label></referenceItem>
+                </groupItem>
+                <groupItem>
+                    <referenceItem class="centered" role="title" style="-uslm-dtd:toc-entry"><designator>TITLE II—</designator><label>SUICIDE PREVENTION</label></referenceItem>
+                    <referenceItem role="section" style="-uslm-dtd:toc-entry"><designator>Sec. 201.</designator><label> Department of Veterans Affairs provision of emergent suicide care.</label></referenceItem>
+                    <referenceItem role="section" style="-uslm-dtd:toc-entry"><designator>Sec. 202.</designator><label> Education program for family members and caregivers of veterans with mental health disorders.</label></referenceItem>
+                    <referenceItem role="section" style="-uslm-dtd:toc-entry"><designator>Sec. 203.</designator><label> Interagency Task Force on Outdoor Recreation for Veterans.</label></referenceItem>
+                    <referenceItem role="section" style="-uslm-dtd:toc-entry"><designator>Sec. 204.</designator><label> Contact of certain veterans to encourage receipt of comprehensive medical examinations.</label></referenceItem>
+                    <referenceItem role="section" style="-uslm-dtd:toc-entry"><designator>Sec. 205.</designator><label> Police crisis intervention training of Department of Veterans Affairs.</label></referenceItem>
+                </groupItem>
+                <groupItem>
+                    <referenceItem class="centered" role="title" style="-uslm-dtd:toc-entry"><designator>TITLE III—</designator><label>IMPROVEMENT OF CARE AND SERVICES FOR WOMEN VETERANS</label></referenceItem>
+                    <referenceItem role="section" style="-uslm-dtd:toc-entry"><designator>Sec. 301.</designator><label> Gap analysis of Department of Veterans Affairs programs that provide assistance to women veterans who are homeless.</label></referenceItem>
+                    <referenceItem role="section" style="-uslm-dtd:toc-entry"><designator>Sec. 302.</designator><label> Report on locations where women veterans are using health care from Department of Veterans Affairs.</label></referenceItem>
+                </groupItem></toc></content>
+            </subsection>
+        </section>
+        <title identifier="/us/sComp/116/214/tI" style="-uslm-dtd:title" styleType="OLC">
+            <num style="-uslm-dtd:enum" value="I">TITLE I—</num><heading style="-uslm-dtd:header">IMPROVEMENT OF TRANSITION OF INDIVIDUALS TO SERVICES FROM DEPARTMENT OF VETERANS AFFAIRS </heading>
+            <section identifier="/us/sComp/116/214/tI/s101" style="-uslm-dtd:section" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="101">SEC. 101. </num><editorialNote role="uscRef" style="-uslm-dtd:usc-reference"><b>[</b><ref href="/us/usc/t38/s6303">38 U.S.C. 6303 note</ref><b>]</b> </editorialNote><heading style="-uslm-dtd:header">PILOT PROGRAM ON INFORMATION SHARING BETWEEN DEPARTMENT OF VETERANS AFFAIRS AND DESIGNATED RELATIVES AND FRIENDS OF VETERANS REGARDING ASSISTANCE AND BENEFITS AVAILABLE TO THE VETERANS. </heading>
+                <subsection identifier="/us/sComp/116/214/tI/s101/a" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="a">(a) </num><heading style="-uslm-dtd:header">Pilot Program Required.—</heading>
+                    <paragraph identifier="/us/sComp/116/214/tI/s101/a/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><heading style="-uslm-dtd:header">In general.—</heading><chapeau style="-uslm-dtd:text">Not later than one year after the date of the enactment of this Act, the Secretary of Veterans Affairs shall commence carrying out a pilot program— </chapeau>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/a/1/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">to encourage members of the Armed Forces who are transitioning from service in the Armed Forces to civilian life, before separating from such service, to designate up to 10 persons to whom information regarding the assistance and benefits available to the veterans under laws administered by the Secretary shall be disseminated using the contact information obtained under paragraph (7); and </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/a/1/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><content style="-uslm-dtd:text">provides such persons, within 30 days after the date on which such persons are designated under subparagraph (A), the option to elect to receive such information. </content>
+                        </subparagraph>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tI/s101/a/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><heading style="-uslm-dtd:header">Duration.—</heading><content style="-uslm-dtd:text">The Secretary shall carry out the pilot program during a period beginning on the date of the commencement of the pilot program that is not less than two years. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tI/s101/a/3" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="3">(3) </num><heading style="-uslm-dtd:header">Dissemination.—</heading><content style="-uslm-dtd:text">The Secretary shall disseminate information described in paragraph (1)(A) under the pilot program no less than quarterly. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tI/s101/a/4" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="4">(4) </num><heading style="-uslm-dtd:header">Types of information.—</heading><chapeau style="-uslm-dtd:text">The types of information to be disseminated under the pilot program to persons who elect to receive such information shall include information regarding the following: </chapeau>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/a/4/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">Services and benefits offered to veterans and their family members by the Department of Veterans Affairs. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/a/4/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><content style="-uslm-dtd:text">Challenges and stresses that might accompany transitioning from service in the Armed Forces to civilian life. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/a/4/C" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="C">(C) </num><content style="-uslm-dtd:text">Services available to veterans and their family members to cope with the experiences and challenges of service in the Armed Forces and transition from such service to civilian life. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/a/4/D" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="D">(D) </num><content style="-uslm-dtd:text">Services available through community partner organizations to support veterans and their family members. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/a/4/E" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="E">(E) </num><content style="-uslm-dtd:text">Services available through Federal, State, and local government agencies to support veterans and their family members. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/a/4/F" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="F">(F) </num><content style="-uslm-dtd:text">The environmental health registry program, health and wellness programs, and resources for preventing and managing diseases and illnesses.</content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/a/4/G" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="G">(G) </num><content style="-uslm-dtd:text">A toll-free telephone number through which such persons who elect to receive information under the pilot program may request information regarding the program. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/a/4/H" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="H">(H) </num><content style="-uslm-dtd:text">Such other matters as the Secretary, in consultation with members of the Armed Forces and such persons who elect to receive information under the pilot program, determines to be appropriate. </content>
+                        </subparagraph>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tI/s101/a/5" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="5">(5) </num><heading style="-uslm-dtd:header">Privacy of information.—</heading><chapeau style="-uslm-dtd:text">In carrying out the pilot program, the Secretary may not disseminate information under paragraph (4) in violation of laws and regulations pertaining to the privacy of members of the Armed Forces, including requirements pursuant to— </chapeau>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/a/5/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">section 552a of title 5, United States Code; and</content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/a/5/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><content style="-uslm-dtd:text">the Health Insurance Portability and Accountability Act of 1996 (Public Law 104-191). </content>
+                        </subparagraph>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tI/s101/a/6" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="6">(6) </num><heading style="-uslm-dtd:header">Notice and modifications.—</heading><chapeau style="-uslm-dtd:text">In carrying out the pilot program, the Secretary shall, with respect to a veteran— </chapeau>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/a/6/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">ensure that such veteran is notified of the ability to modify designations made by such veteran under paragraph (1)(A); and </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/a/6/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><content style="-uslm-dtd:text">upon the request of a veteran, authorize such veteran to modify such designations at any time. </content>
+                        </subparagraph>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tI/s101/a/7" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="7">(7) </num><heading style="-uslm-dtd:header">Contact information.—</heading><content style="-uslm-dtd:text">In making a designation under the pilot program, a veteran shall provide necessary contact information, specifically including an email address, to facilitate the dissemination of information regarding the assistance and benefits available to the veteran under laws administered by the Secretary. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tI/s101/a/8" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="8">(8) </num><heading style="-uslm-dtd:header">Opt-in and opt-out of pilot program.—</heading>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/a/8/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><heading style="-uslm-dtd:header">Opt-in by members.—</heading><content style="-uslm-dtd:text">A veteran may participate in the pilot program only if the veteran voluntarily elects to participate in the program. A veteran seeking to make such an election shall make such election in a manner, and by including such information, as the Secretary shall specify for purposes of the pilot program. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/a/8/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><heading style="-uslm-dtd:header">Opt-in by designated recipients.—</heading><content style="-uslm-dtd:text">A person designated pursuant to paragraph (1)(A) may receive information under the pilot program only if the person makes the election described in paragraph (1)(B). </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/a/8/C" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="C">(C) </num><heading style="-uslm-dtd:header">Opt-out.—</heading><content style="-uslm-dtd:text">In carrying out the pilot program, the Secretary shall, with respect to a person who has elected to receive information under such pilot program, cease disseminating such information to that person upon request of such person. </content>
+                        </subparagraph>
+                    </paragraph>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tI/s101/b" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="b">(b) </num><heading style="-uslm-dtd:header">Survey and Report on Pilot Program.—</heading>
+                    <paragraph identifier="/us/sComp/116/214/tI/s101/b/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><heading style="-uslm-dtd:header">Survey.—</heading>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/b/1/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><heading style="-uslm-dtd:header">In general.—</heading><content style="-uslm-dtd:text">Not later than one year after the date of the commencement of the pilot program and not less frequently than once each year thereafter for the duration of the pilot program, the Secretary shall administer a survey to persons who ever elected to receive information under the pilot program for the purpose of receiving feedback regarding the quality of information disseminated under this section. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/b/1/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><heading style="-uslm-dtd:header">Elements.—</heading><chapeau style="-uslm-dtd:text">Each survey conducted under subparagraph (A) shall include solicitation of the following: </chapeau>
+                            <clause identifier="/us/sComp/116/214/tI/s101/b/1/B/i" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="i">(i) </num><chapeau style="-uslm-dtd:text">Feedback on the following:</chapeau>
+                                <subclause identifier="/us/sComp/116/214/tI/s101/b/1/B/i/I" style="-uslm-dtd:subclause" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="I">(I) </num><content style="-uslm-dtd:text">The nature of information disseminated under the pilot program. </content>
+                                </subclause>
+                                <subclause identifier="/us/sComp/116/214/tI/s101/b/1/B/i/II" style="-uslm-dtd:subclause" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="II">(II) </num><content style="-uslm-dtd:text">Satisfaction with the pilot program. </content>
+                                </subclause>
+                                <subclause identifier="/us/sComp/116/214/tI/s101/b/1/B/i/III" style="-uslm-dtd:subclause" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="III">(III) </num><content style="-uslm-dtd:text">The utility of the pilot program. </content>
+                                </subclause>
+                                <subclause identifier="/us/sComp/116/214/tI/s101/b/1/B/i/IV" style="-uslm-dtd:subclause" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="IV">(IV) </num><content style="-uslm-dtd:text">Overall pilot program successes and challenges. </content>
+                                </subclause>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tI/s101/b/1/B/ii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="ii">(ii) </num><content style="-uslm-dtd:text">Recommendations for improving the pilot program. </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tI/s101/b/1/B/iii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="iii">(iii) </num><content style="-uslm-dtd:text">Reasons for opting in or out of the pilot program. </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tI/s101/b/1/B/iv" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="iv">(iv) </num><content style="-uslm-dtd:text">Such other feedback or matters as the Secretary considers appropriate. </content>
+                            </clause>
+                        </subparagraph>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tI/s101/b/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><heading style="-uslm-dtd:header">Report.—</heading>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/b/2/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><heading style="-uslm-dtd:header">In general.—</heading><content style="-uslm-dtd:text">Not later than three years after the date on which the pilot program commences, the Secretary shall submit to the Committees on Veterans’ Affairs of the House of Representatives and the Senate a final report on the pilot program. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s101/b/2/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><heading style="-uslm-dtd:header">Contents.—</heading><chapeau style="-uslm-dtd:text">The report submitted under subparagraph (A) shall include the following: </chapeau>
+                            <clause identifier="/us/sComp/116/214/tI/s101/b/2/B/i" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="i">(i) </num><content style="-uslm-dtd:text">The results of the survey administered under paragraph (1). </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tI/s101/b/2/B/ii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="ii">(ii) </num><content style="-uslm-dtd:text">The number of participants enrolled in the pilot program who are veterans. </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tI/s101/b/2/B/iii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="iii">(iii) </num><content style="-uslm-dtd:text">The number of persons designated under subsection (a)(1)(A). </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tI/s101/b/2/B/iv" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="iv">(iv) </num><content style="-uslm-dtd:text">The number of such persons who opted in or out of the pilot program under subsection (a)(8). </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tI/s101/b/2/B/v" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="v">(v) </num><content style="-uslm-dtd:text">The average period such persons remained in the pilot program. </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tI/s101/b/2/B/vi" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="vi">(vi) </num><content style="-uslm-dtd:text">An assessment of the feasibility and advisability of making the pilot program permanent. </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tI/s101/b/2/B/vii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="vii">(vii) </num><content style="-uslm-dtd:text">Identification of legislative or administrative action that may be necessary if the pilot program is made permanent. </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tI/s101/b/2/B/viii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="viii">(viii) </num><content style="-uslm-dtd:text">A plan to expand the pilot program if the pilot program is made permanent. </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tI/s101/b/2/B/ix" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="ix">(ix) </num><content style="-uslm-dtd:text">If the Secretary finds under clause (vi) that making the pilot program permanent is not feasible or advisable, a justification for such finding. </content>
+                            </clause>
+                        </subparagraph>
+                    </paragraph>
+                </subsection>
+            </section>
+            <section identifier="/us/sComp/116/214/tI/s102" style="-uslm-dtd:section" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="102">SEC. 102. </num><heading style="-uslm-dtd:header">ANNUAL REPORT ON SOLID START PROGRAM OF DEPARTMENT OF VETERANS AFFAIRS. </heading>
+                <subsection identifier="/us/sComp/116/214/tI/s102/a" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="a">(a) </num><heading style="-uslm-dtd:header">Reports Required.—</heading><content style="-uslm-dtd:text">Not later than 180 days after the date of the enactment of this Act, and annually thereafter for a period of five years, the Secretary of Veterans Affairs shall submit to the Committees on Veterans’ Affairs of the Senate and House of Representatives a report on the Solid Start program of the Department of Veterans Affairs. </content>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tI/s102/b" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="b">(b) </num><heading style="-uslm-dtd:header">Elements.—</heading><chapeau style="-uslm-dtd:text">Each report under subsection (a) shall include the following: </chapeau>
+                    <paragraph identifier="/us/sComp/116/214/tI/s102/b/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><chapeau style="-uslm-dtd:text">With respect to each veteran called or emailed under the Solid Start program: </chapeau>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s102/b/1/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">The Armed Force in which the veteran served. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s102/b/1/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><content style="-uslm-dtd:text">Age. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s102/b/1/C" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="C">(C) </num><content style="-uslm-dtd:text">Gender. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s102/b/1/D" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="D">(D) </num><content style="-uslm-dtd:text">Whether the veteran responded to the call or email.</content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s102/b/1/E" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="E">(E) </num><content style="-uslm-dtd:text">Whether the call or email resulted in a call to the Veterans Crisis Line established pursuant to section 1720F(h) of title 38, United States Code.</content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tI/s102/b/1/F" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="F">(F) </num><chapeau style="-uslm-dtd:text">Whether the call or email resulted in a referral to— </chapeau>
+                            <clause identifier="/us/sComp/116/214/tI/s102/b/1/F/i" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="i">(i) </num><content style="-uslm-dtd:text">compensation and pension determination; </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tI/s102/b/1/F/ii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="ii">(ii) </num><content style="-uslm-dtd:text">enrollment in the patient enrollment system of the Department; or </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tI/s102/b/1/F/iii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="iii">(iii) </num><content style="-uslm-dtd:text">any other program or benefit under the laws administered by the Secretary. </content>
+                            </clause>
+                        </subparagraph>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tI/s102/b/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><content style="-uslm-dtd:text">Any change to the Solid Start program implemented by the Secretary since the date of the previous such report. </content>
+                    </paragraph>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tI/s102/c" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="c">(c) </num><heading style="-uslm-dtd:header">Prohibition on Personally Identifiable Information.—</heading><content style="-uslm-dtd:text">No report under subsection (a) may contain any personally identifiable information regarding a veteran. </content>
+                </subsection>
+            </section>
+        </title>
+        <title identifier="/us/sComp/116/214/tII" style="-uslm-dtd:title" styleType="OLC">
+            <num style="-uslm-dtd:enum" value="II">TITLE II—</num><heading style="-uslm-dtd:header">SUICIDE PREVENTION </heading>
+            <section identifier="/us/sComp/116/214/tII/s201" style="-uslm-dtd:section" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="201">SEC. 201. </num><heading style="-uslm-dtd:header">DEPARTMENT OF VETERANS AFFAIRS PROVISION OF EMERGENT SUICIDE CARE. </heading>
+                <subsection identifier="/us/sComp/116/214/tII/s201/a" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="a">(a) </num><heading style="-uslm-dtd:header">In General.—</heading><content style="-uslm-dtd:text">Subchapter II of chapter 17 of title 38, United States Code, is amended by adding at the end the following new section:<quotedContent style="-uslm-dtd:quoted-block">
+                    <section style="-uslm-dtd:section" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1720J">“SEC. 1720J. </num><editorialNote role="uscRef" style="-uslm-dtd:usc-reference"><b>[</b><ref href="/us/usc/t38/s1720J">38 U.S.C. 1720J</ref><b>]</b> </editorialNote><heading style="-uslm-dtd:header"> Emergent suicide care </heading>
+                        <subsection style="-uslm-dtd:subsection" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="a">“(a) </num><heading style="-uslm-dtd:header">Emergent Suicide Care.—</heading><chapeau style="-uslm-dtd:text">Pursuant to this section, the Secretary shall— </chapeau>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="1">“(1) </num><content style="-uslm-dtd:text">furnish emergent suicide care to an eligible individual at a medical facility of the Department; </content>
+                            </paragraph>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="2">“(2) </num><content style="-uslm-dtd:text">pay for emergent suicide care provided to an eligible individual at a non-Department facility; and </content>
+                            </paragraph>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="3">“(3) </num><content style="-uslm-dtd:text">reimburse an eligible individual for emergent suicide care provided to the eligible individual at a non-Department facility. </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection style="-uslm-dtd:subsection" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="b">“(b) </num><heading style="-uslm-dtd:header">Eligibility.—</heading><chapeau style="-uslm-dtd:text">An individual is eligible for emergent suicide care under subsection (a) if the individual is in an acute suicidal crisis and is either of the following: </chapeau>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="1">“(1) </num><content style="-uslm-dtd:text">A veteran (as defined in section 101). </content>
+                            </paragraph>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="2">“(2) </num><content style="-uslm-dtd:text">An individual described in section 1720I(b) of this title. </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection style="-uslm-dtd:subsection" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="c">“(c) </num><heading style="-uslm-dtd:header">Period of Care.—</heading><paragraph class="inline" style="-uslm-dtd:paragraph" styleType="OLC"><num style="-uslm-dtd:enum" value="1">(1) </num><chapeau style="-uslm-dtd:text">Emergent suicide care provided under subsection (a) shall be furnished to an eligible individual— </chapeau>
+                            <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="A">“(A) </num><content style="-uslm-dtd:text">through inpatient or crisis residential care, for a period not to exceed 30 days; or </content>
+                            </subparagraph>
+                            <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="B">“(B) </num><content style="-uslm-dtd:text">if care under subparagraph (A) is unavailable, or if such care is not clinically appropriate, as outpatient care for a period not to exceed 90 days. </content>
+                            </subparagraph></paragraph>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="2">“(2) </num><content style="-uslm-dtd:text">If, upon the expiration of a period under paragraph (1), the Secretary determines that the eligible individual remains in an acute suicidal crisis, the Secretary may extend such period as the Secretary determines appropriate. </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection style="-uslm-dtd:subsection" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="d">“(d) </num><heading style="-uslm-dtd:header">Notification.—</heading><content style="-uslm-dtd:text">An eligible individual who receives emergent suicide care under subsection (a) at a non-Department facility (or a person acting on behalf of the individual) shall notify the Secretary of such care within seven days of admission to such facility.</content>
+                        </subsection>
+                        <subsection style="-uslm-dtd:subsection" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="e">“(e) </num><heading style="-uslm-dtd:header">Outreach.—</heading><chapeau style="-uslm-dtd:text">During any period when an eligible individual is receiving emergent suicide care under subsection (a), the Secretary shall— </chapeau>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="1">“(1) </num><chapeau style="-uslm-dtd:text">ensure that— </chapeau>
+                                <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="A">“(A) </num><content style="-uslm-dtd:text">in the case of an eligible individual whom the Veterans Crisis Line recommends to seek emergent suicide care at a medical facility of the Department, the Veterans Crisis Line notifies the Suicide Prevention Coordinator of such medical facility; </content>
+                                </subparagraph>
+                                <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="B">“(B) </num><content style="-uslm-dtd:text">in the case of an eligible individual who presents at a medical facility of the Department in an acute suicidal crisis without a recommendation by the Veterans Crisis Line, the Secretary notifies the Suicide Prevention Coordinator; </content>
+                                </subparagraph>
+                                <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="C">“(C) </num><content style="-uslm-dtd:text">in the case of an eligible individual whom the Veterans Crisis Line recommends to seek treatment at a non-Department facility, the Veterans Crisis Line notifies the Suicide Prevention Coordinator and the Office of Community Care at the medical facility of the Department located nearest to the eligible individual; and </content>
+                                </subparagraph>
+                                <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="D">“(D) </num><content style="-uslm-dtd:text">in the case of an eligible individual who presents at a non-Department facility in an acute suicidal crisis without a recommendation by the Veterans Crisis Line and for whom the Secretary receives a notification under subsection (d), the Secretary notifies the Suicide Prevention Coordinator and the Office of Community Care at the medical facility of the Department located nearest to the eligible individual; </content>
+                                </subparagraph>
+                            </paragraph>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="2">“(2) </num><content style="-uslm-dtd:text">determine the eligibility of the eligible individual for other programs and benefits under the laws administered by the Secretary (or shall make such determination as soon as practicable following the period of such emergent suicide care); and </content>
+                            </paragraph>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="3">“(3) </num><content style="-uslm-dtd:text">make referrals for care following the period of such emergent suicide care, as the Secretary determines appropriate. </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection style="-uslm-dtd:subsection" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="f">“(f) </num><heading style="-uslm-dtd:header">Prohibition on Charge.—</heading><paragraph class="inline" style="-uslm-dtd:paragraph" styleType="OLC"><num style="-uslm-dtd:enum" value="1">(1) </num><chapeau style="-uslm-dtd:text">If the Secretary provides emergent suicide care to an eligible individual under subsection (a), the Secretary— </chapeau>
+                            <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="A">“(A) </num><content style="-uslm-dtd:text">may not charge the eligible individual for any cost of such emergent suicide care; and </content>
+                            </subparagraph>
+                            <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="B">“(B) </num><content style="-uslm-dtd:text">shall pay for any costs of emergency transportation to a facility for such emergent suicide care (as such costs are determined pursuant to section 1725 of this title, to the extent practicable). </content>
+                            </subparagraph></paragraph>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="2">“(2)</num><subparagraph class="inline" style="-uslm-dtd:subparagraph" styleType="OLC"><num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">In addition to the requirements of paragraph (1), if the Secretary pays for emergent suicide care provided under subsection (a) to an eligible individual at a non-Department facility, the Secretary shall reimburse the facility for the reasonable value of such emergent suicide care. </content></subparagraph>
+                                <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="B">“(B)</num><clause class="inline" style="-uslm-dtd:clause" styleType="OLC"><num style="-uslm-dtd:enum" value="i">(i) </num><content style="-uslm-dtd:text">In carrying out subparagraph (A), the Secretary may determine the amount to reimburse a non-Department facility in a similar manner to the manner in which the Secretary determines reimbursement amounts for that non-Department facility for medical care and services provided under another provision of this chapter.</content></clause>
+                                    <clause style="-uslm-dtd:clause" styleType="OLC">
+                                        <num style="-uslm-dtd:enum" value="ii">“(ii) </num><content style="-uslm-dtd:text">The requirements of section 1725(c)(3) of this title shall apply with respect to payments made under subparagraph (A) of this paragraph. </content>
+                                    </clause>
+                                </subparagraph>
+                            </paragraph>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="3">“(3) </num><content style="-uslm-dtd:text">In the case of an eligible individual who receives emergent suicide care under this section and who is entitled to emergent suicide care (or payment for emergent suicide care) under a health-plan contract, the Secretary may recover the costs of such emergent suicide care provided under this section, other than for such care for a service-connected disability. </content>
+                            </paragraph>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="4">“(4) </num><content style="-uslm-dtd:text">In carrying out subsection (d), the Secretary may not charge an eligible individual for any cost of emergent suicide care provided under subsection (a) solely by reason of the Secretary not having been notified of such care pursuant to such subsection. </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection style="-uslm-dtd:subsection" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="g">“(g) </num><heading style="-uslm-dtd:header">Annual Report.—</heading><chapeau style="-uslm-dtd:text">Not less than once each year, the Secretary shall submit to the Committees on Veterans’ Affairs of the Senate and the House of Representatives a report on emergent suicide care provided under subsection (a). Each such report shall include, for the year covered by the report— </chapeau>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="1">“(1) </num><content style="-uslm-dtd:text">the number of eligible individuals who received emergent suicide care under subsection (a); </content>
+                            </paragraph>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="2">“(2) </num><content style="-uslm-dtd:text">demographic information regarding eligible individuals described in paragraph (1); </content>
+                            </paragraph>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="3">“(3) </num><content style="-uslm-dtd:text">the types of care furnished or paid for this section; and </content>
+                            </paragraph>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="4">“(4) </num><content style="-uslm-dtd:text">the total cost of providing care under subsection (a). </content>
+                            </paragraph>
+                        </subsection>
+                        <subsection style="-uslm-dtd:subsection" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="h">“(h) </num><heading style="-uslm-dtd:header">Definitions.—</heading><chapeau style="-uslm-dtd:text">In this section: </chapeau>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="1">“(1) </num><content style="-uslm-dtd:text">The term ‘<quotedText style="-uslm-dtd:quote">acute suicidal crisis</quotedText>’ means that an individual was determined to be at imminent risk of self-harm by a trained crisis responder or health care provider.</content>
+                            </paragraph>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="2">“(2) </num><chapeau style="-uslm-dtd:text">The term ‘<quotedText style="-uslm-dtd:quote">crisis residential care</quotedText>’ means crisis stabilization care provided—</chapeau>
+                                <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="A">“(A) </num><content style="-uslm-dtd:text">in a residential setting; and </content>
+                                </subparagraph>
+                                <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="B">“(B) </num><content style="-uslm-dtd:text">in a facility other than a hospital. </content>
+                                </subparagraph>
+                            </paragraph>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="3">“(3) </num><chapeau style="-uslm-dtd:text">The term ‘<quotedText style="-uslm-dtd:quote">crisis stabilization care</quotedText>’ includes, with respect to an individual in acute suicidal crisis, care that ensures, to the extent practicable, immediate safety and reduces—</chapeau>
+                                <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="A">“(A) </num><content style="-uslm-dtd:text">the severity of distress; </content>
+                                </subparagraph>
+                                <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="B">“(B) </num><content style="-uslm-dtd:text">the need for urgent care; or </content>
+                                </subparagraph>
+                                <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="C">“(C) </num><content style="-uslm-dtd:text">the likelihood that the distress under subparagraph (A) or need under subparagraph (B) will increase during the transfer of that individual from a facility at which the individual has received care for that acute suicidal crisis. </content>
+                                </subparagraph>
+                            </paragraph>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="4">“(4) </num><chapeau style="-uslm-dtd:text">The term ‘<quotedText style="-uslm-dtd:quote">emergent suicide care</quotedText>’ means crisis stabilization care provided to an eligible individual—</chapeau>
+                                <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="A">“(A) </num><content style="-uslm-dtd:text">pursuant to a recommendation of the eligible individual from the Veterans Crisis Line; or </content>
+                                </subparagraph>
+                                <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="B">“(B) </num><content style="-uslm-dtd:text">who presents at a medical facility in an acute suicidal crisis. </content>
+                                </subparagraph>
+                            </paragraph>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="5">“(5) </num><content style="-uslm-dtd:text">The term ‘<quotedText style="-uslm-dtd:quote">health-plan contract</quotedText>’ has the meaning given such term in section 1725 of this title.</content>
+                            </paragraph>
+                            <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="6">“(6) </num><content style="-uslm-dtd:text">The term ‘<quotedText style="-uslm-dtd:quote">Veterans Crisis Line</quotedText>’ means the hotline under section 1720F(h) of this title.”</content>
+                            </paragraph>
+                        </subsection>
+                    </section></quotedContent>.</content>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s201/b" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="b">(b) </num><editorialNote role="uscRef" style="-uslm-dtd:usc-reference"><b>[</b><ref href="/us/usc/t38/s1701">38 U.S.C. 1701</ref><b>]</b> </editorialNote><heading style="-uslm-dtd:header">Clerical Amendment.—</heading><content style="-uslm-dtd:text">The table of sections at the beginning of such chapter is amended by inserting after the item relation to section 1720I the following new item: <quotedContent style="-uslm-dtd:quoted-block">
+                    <toc style="-uslm-dtd:toc">
+                        <referenceItem role="section" style="-uslm-dtd:toc-entry"><designator>“1720J.</designator><label> Emergent suicide care.”</label></referenceItem>
+                    </toc></quotedContent>.</content>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s201/c" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="c">(c) </num><editorialNote role="uscRef" style="-uslm-dtd:usc-reference"><b>[</b><ref href="/us/usc/t38/s1720J">38 U.S.C. 1720J note</ref><b>]</b> </editorialNote><heading style="-uslm-dtd:header">Effective Date.—</heading><content style="-uslm-dtd:text">The Secretary shall furnish or pay for emergent suicide care under section 1720J of title 38, United States Code, as added by subsection (a), beginning on the date that is 270 days after the date of the enactment of this Act.</content>
+                </subsection>
+            </section>
+            <section identifier="/us/sComp/116/214/tII/s202" style="-uslm-dtd:section" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="202">SEC. 202. </num><editorialNote role="uscRef" style="-uslm-dtd:usc-reference"><b>[</b><ref href="/us/usc/t38/s1720G">38 U.S.C. 1720G note</ref><b>]</b> </editorialNote><heading style="-uslm-dtd:header">EDUCATION PROGRAM FOR FAMILY MEMBERS AND CAREGIVERS OF VETERANS WITH MENTAL HEALTH DISORDERS. </heading>
+                <subsection identifier="/us/sComp/116/214/tII/s202/a" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="a">(a) </num><heading style="-uslm-dtd:header">Establishment.—</heading><content style="-uslm-dtd:text">Not later than 270 days after the date of the enactment of this Act, the Secretary of Veterans Affairs shall establish an education program (in this section referred to as the “education program”) for the education and training of caregivers and family members of eligible veterans with mental health disorders. </content>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s202/b" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="b">(b) </num><heading style="-uslm-dtd:header">Education Program.—</heading>
+                    <paragraph identifier="/us/sComp/116/214/tII/s202/b/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><heading style="-uslm-dtd:header">In general.—</heading><content style="-uslm-dtd:text">Under the education program, the Secretary shall provide a course of education to caregivers and family members of eligible veterans on matters relating to coping with mental health disorders in veterans. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s202/b/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><heading style="-uslm-dtd:header">Duration.—</heading><content style="-uslm-dtd:text">The Secretary shall carry out the education program through September 30, 2027.</content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s202/b/3" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="3">(3) </num><heading style="-uslm-dtd:header">Scope.—</heading>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/b/3/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><heading style="-uslm-dtd:header">Caregivers.—</heading><chapeau style="-uslm-dtd:text">The Secretary, with respect to the component of the education program that relates to the education and training of caregivers, shall— </chapeau>
+                            <clause identifier="/us/sComp/116/214/tII/s202/b/3/A/i" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="i">(i) </num><content style="-uslm-dtd:text">include such component in the training provided pursuant to the program of comprehensive assistance for family caregivers of the Department of Veterans Affairs established under section 1720G(a) of title 38, United States Code; and</content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tII/s202/b/3/A/ii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="ii">(ii) </num><content style="-uslm-dtd:text">make such component available on the Internet website of the Department that relates to caregiver training. </content>
+                            </clause>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/b/3/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><heading style="-uslm-dtd:header">Family members.—</heading><chapeau style="-uslm-dtd:text">The Secretary shall carry out the component of the education program that relates to the education and training of non-caregiver family members at facilities of the Department as follows: </chapeau>
+                            <clause identifier="/us/sComp/116/214/tII/s202/b/3/B/i" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="i">(i) </num><content style="-uslm-dtd:text">Not less than five medical centers of the Department. </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tII/s202/b/3/B/ii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="ii">(ii) </num><content style="-uslm-dtd:text">Not less than five clinics of the Department. </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tII/s202/b/3/B/iii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="iii">(iii) </num><content style="-uslm-dtd:text">Not less than five Vet Centers (as defined in section 1712A(h) of title 38, United States Code).</content>
+                            </clause>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/b/3/C" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="C">(C) </num><heading style="-uslm-dtd:header">Solicitation of applications.—</heading><content style="-uslm-dtd:text">In selecting locations pursuant to subparagraph (B), the Secretary shall solicit applications from eligible facilities of the Department that are interested in carrying out the education program. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/b/3/D" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="D">(D) </num><heading style="-uslm-dtd:header">Considerations.—</heading><chapeau style="-uslm-dtd:text">In selecting locations pursuant to subparagraph (B), the Secretary shall consider the feasibility and advisability of selecting locations in the following areas: </chapeau>
+                            <clause identifier="/us/sComp/116/214/tII/s202/b/3/D/i" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="i">(i) </num><content style="-uslm-dtd:text">Rural areas.</content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tII/s202/b/3/D/ii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="ii">(ii) </num><content style="-uslm-dtd:text">Areas that are not in close proximity to an active duty installation. </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tII/s202/b/3/D/iii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="iii">(iii) </num><content style="-uslm-dtd:text">Areas in different geographic locations. </content>
+                            </clause>
+                        </subparagraph>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s202/b/4" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="4">(4) </num><heading style="-uslm-dtd:header">Contracts.—</heading>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/b/4/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><heading style="-uslm-dtd:header">In general.—</heading><content style="-uslm-dtd:text">In carrying out the education program, the Secretary shall enter into contracts with qualified entities described in subparagraph (B) to offer the course of education described in paragraph (5) to family members and caregivers of eligible veterans and covered veterans. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/b/4/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><heading style="-uslm-dtd:header">Qualified entity described.—</heading><chapeau style="-uslm-dtd:text">A qualified entity described in this subparagraph is a non-profit entity with experience in mental health education and outreach, including work with children, teens, and young adults, that— </chapeau>
+                            <clause identifier="/us/sComp/116/214/tII/s202/b/4/B/i" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="i">(i) </num><content style="-uslm-dtd:text">uses high quality, relevant, and age-appropriate information in educational programming, materials, and coursework, including such programming, materials, and coursework for children, teens, and young adults; and </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tII/s202/b/4/B/ii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="ii">(ii) </num><content style="-uslm-dtd:text">works with agencies, departments, nonprofit mental health organizations, early childhood educators, and mental health providers to develop educational programming, materials, and coursework. </content>
+                            </clause>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/b/4/C" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="C">(C) </num><heading style="-uslm-dtd:header">Priority.—</heading><content style="-uslm-dtd:text">In entering into contracts under this paragraph, the Secretary shall give priority to qualified entities that have demonstrated cultural competence in serving military and veteran populations, and, to the extent practicable, use internet technology for the delivery of course content in an effort to expand the availability of support services, especially in rural areas. </content>
+                        </subparagraph>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s202/b/5" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="5">(5) </num><heading style="-uslm-dtd:header">Course of education described.—</heading><chapeau style="-uslm-dtd:text">The course of education described in this paragraph shall consist of curriculum that includes the following: </chapeau>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/b/5/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">General education on different mental health disorders, including information to improve understanding of the experiences of individuals suffering from such disorders. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/b/5/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><content style="-uslm-dtd:text">Techniques for handling crisis situations and administering mental health first aid to individuals suffering from a mental health disorder. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/b/5/C" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="C">(C) </num><content style="-uslm-dtd:text">Techniques for coping with the stress of living with an individual suffering from a mental health disorder. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/b/5/D" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="D">(D) </num><content style="-uslm-dtd:text">Information on additional services available for family members and caregivers through the Department or community organizations and providers related to mental health disorders. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/b/5/E" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="E">(E) </num><content style="-uslm-dtd:text">Such other matters as the Secretary considers appropriate. </content>
+                        </subparagraph>
+                    </paragraph>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s202/c" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="c">(c) </num><heading style="-uslm-dtd:header">Surveys.—</heading>
+                    <paragraph identifier="/us/sComp/116/214/tII/s202/c/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><heading style="-uslm-dtd:header">In general.—</heading><chapeau style="-uslm-dtd:text">The Secretary shall conduct a comprehensive survey of the satisfaction of individuals that have participated in the course of education described in subsection (b)(5). Such survey shall include a solicitation of feedback on the following: </chapeau>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/c/1/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">The general satisfaction of those individuals with the education and assistance provided under the education program.</content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/c/1/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><content style="-uslm-dtd:text">The perceived effectiveness of the education program in providing education and assistance that is useful for those individuals. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/c/1/C" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="C">(C) </num><content style="-uslm-dtd:text">The applicability of the education program to the issues faced by those individuals. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/c/1/D" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="D">(D) </num><content style="-uslm-dtd:text">Such other matters as the Secretary considers appropriate. </content>
+                        </subparagraph>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s202/c/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><heading style="-uslm-dtd:header">Compilation of information.—</heading><chapeau style="-uslm-dtd:text">The information compiled as a result of the surveys conducted under paragraph (1) shall be— </chapeau>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/c/2/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">disaggregated by facility type at which the education program was carried out; and </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/c/2/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><content style="-uslm-dtd:text">included in the annual reports under subsection (d)(1). </content>
+                        </subparagraph>
+                    </paragraph>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s202/d" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="d">(d) </num><heading style="-uslm-dtd:header">Reports.—</heading>
+                    <paragraph identifier="/us/sComp/116/214/tII/s202/d/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><heading style="-uslm-dtd:header">Annual reports.—</heading>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/d/1/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><heading style="-uslm-dtd:header">In general.—</heading><chapeau style="-uslm-dtd:text">Not later than one year after the date of the commencement of the education program and not later than September 30 each year thereafter until 2024, the Secretary shall submit to the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives a report on— </chapeau>
+                            <clause identifier="/us/sComp/116/214/tII/s202/d/1/A/i" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="i">(i) </num><content style="-uslm-dtd:text">the education program; and </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tII/s202/d/1/A/ii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="ii">(ii) </num><content style="-uslm-dtd:text">the feasibility and advisability of expanding the education program to include the establishment of a peer support program composed of individuals who complete the education program (in this section referred to as a “peer support program”). </content>
+                            </clause>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/d/1/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><heading style="-uslm-dtd:header">Elements.—</heading><chapeau style="-uslm-dtd:text">Each report submitted under subparagraph (A) shall include the following: </chapeau>
+                            <clause identifier="/us/sComp/116/214/tII/s202/d/1/B/i" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="i">(i) </num><content style="-uslm-dtd:text">The number of individuals that participated in the course of education described in subsection (b)(5) during the year preceding the submission of the report. </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tII/s202/d/1/B/ii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="ii">(ii) </num><content style="-uslm-dtd:text">A detailed analysis of the surveys conducted under subsection (c) with respect to the individuals described in clause (i). </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tII/s202/d/1/B/iii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="iii">(iii) </num><content style="-uslm-dtd:text">Any plans for expansion of the education program. </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tII/s202/d/1/B/iv" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="iv">(iv) </num><content style="-uslm-dtd:text">An analysis of the feasibility and advisability of establishing a peer support program. </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tII/s202/d/1/B/v" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="v">(v) </num><content style="-uslm-dtd:text">The interim findings and conclusions of the Secretary with respect to the success of the education program and the feasibility and advisability of establishing a peer support program. </content>
+                            </clause>
+                        </subparagraph>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s202/d/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><heading style="-uslm-dtd:header">Final report.—</heading>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/d/2/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><heading style="-uslm-dtd:header">In general.—</heading><content style="-uslm-dtd:text">Not later than one year after the completion of the education program, the Secretary shall submit to the Committees on Veterans’ Affairs of the House of Representatives and the Senate a final report on the feasibility and advisability of continuing the education program. </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s202/d/2/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><heading style="-uslm-dtd:header">Elements.—</heading><chapeau style="-uslm-dtd:text">The final report under subparagraph (A) shall include the following: </chapeau>
+                            <clause identifier="/us/sComp/116/214/tII/s202/d/2/B/i" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="i">(i) </num><content style="-uslm-dtd:text">A detailed analysis of the surveys conducted under subsection (c). </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tII/s202/d/2/B/ii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="ii">(ii) </num><content style="-uslm-dtd:text">An analysis of the feasibility and advisability of continuing the education program without entering  into contracts for the course of education described in subsection (b)(5). </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tII/s202/d/2/B/iii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="iii">(iii) </num><content style="-uslm-dtd:text">An analysis of the feasibility and advisability of expanding the education program. </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tII/s202/d/2/B/iv" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="iv">(iv) </num><content style="-uslm-dtd:text">An analysis of the feasibility and advisability of establishing a peer support program. </content>
+                            </clause>
+                        </subparagraph>
+                    </paragraph>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s202/e" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="e">(e) </num><heading style="-uslm-dtd:header">Monitoring of Program.—</heading><content style="-uslm-dtd:text">The Secretary shall select mental health care providers of the Department to monitor the progress of the instruction provided under the education program. </content>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s202/f" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="f">(f) </num><heading style="-uslm-dtd:header">Definitions.—</heading><chapeau style="-uslm-dtd:text">In this section: </chapeau>
+                    <paragraph identifier="/us/sComp/116/214/tII/s202/f/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><content style="-uslm-dtd:text">The term “<quotedText style="-uslm-dtd:quote">eligible veteran</quotedText>” means a veteran who is enrolled in the health care system established under section 1705(a) of title 38, United States Code.</content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s202/f/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><content style="-uslm-dtd:text">The terms “caregiver” and “family member” have the meaning given those terms in section 1720G(d) of title 38, United States Code.</content>
+                    </paragraph>
+                </subsection>
+            </section>
+            <section identifier="/us/sComp/116/214/tII/s203" style="-uslm-dtd:section" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="203">SEC. 203. </num><heading style="-uslm-dtd:header">INTERAGENCY TASK FORCE ON OUTDOOR RECREATION FOR VETERANS. </heading>
+                <subsection identifier="/us/sComp/116/214/tII/s203/a" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="a">(a) </num><heading style="-uslm-dtd:header">Establishment.—</heading><content style="-uslm-dtd:text">Not later than 18 months after the date on which the national emergency declared by the President pursuant to the National Emergencies Act (50 U.S.C. 1601 et seq.) with respect to the Coronavirus Disease 2019 (COVID-19) expires, the Secretary of Veterans Affairs shall establish a task force to be known as the “Task Force on Outdoor Recreation for Veterans” (in this section referred to as the “Task Force”). </content>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s203/b" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="b">(b) </num><heading style="-uslm-dtd:header">Composition.—</heading><chapeau style="-uslm-dtd:text">The Task Force shall be composed of the following members or their designees: </chapeau>
+                    <paragraph identifier="/us/sComp/116/214/tII/s203/b/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><content style="-uslm-dtd:text">The Secretary of Veterans Affairs. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s203/b/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><content style="-uslm-dtd:text">The Secretary of the Interior. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s203/b/3" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="3">(3) </num><content style="-uslm-dtd:text">The Secretary of Health and Human Services. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s203/b/4" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="4">(4) </num><content style="-uslm-dtd:text">The Secretary of Agriculture. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s203/b/5" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="5">(5) </num><content style="-uslm-dtd:text">The Secretary of Defense. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s203/b/6" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="6">(6) </num><content style="-uslm-dtd:text">The Secretary of Homeland Security. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s203/b/7" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="7">(7) </num><content style="-uslm-dtd:text">The Chief of the Army Corps of Engineers. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s203/b/8" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="8">(8) </num><content style="-uslm-dtd:text">At least two representatives from veterans service organizations. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s203/b/9" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="9">(9) </num><content style="-uslm-dtd:text">Any other member that the Secretary of Veterans Affairs determines to be appropriate. </content>
+                    </paragraph>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s203/c" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="c">(c) </num><heading style="-uslm-dtd:header">Chairpersons.—</heading><content style="-uslm-dtd:text">The Secretary of Veterans Affairs and the Secretary of the Interior shall serve as co-chairpersons of the Task Force (in this section referred to as the “Chairpersons”). </content>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s203/d" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="d">(d) </num><heading style="-uslm-dtd:header">Duties.—</heading>
+                    <paragraph identifier="/us/sComp/116/214/tII/s203/d/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><heading style="-uslm-dtd:header">Task force.—</heading><chapeau style="-uslm-dtd:text">The duties of the Task Force shall be— </chapeau>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s203/d/1/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">to identify opportunities to formalize coordination between the Department of Veterans Affairs, public land agencies, and partner organizations regarding the use of public lands and other outdoor spaces for facilitating health and wellness for veterans; </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s203/d/1/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><content style="-uslm-dtd:text">to identify barriers that exist to providing veterans with opportunities to augment the delivery of services for health and wellness through the use of outdoor recreation on public lands and other outdoor spaces; and </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s203/d/1/C" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="C">(C) </num><content style="-uslm-dtd:text">to develop recommendations to better facilitate the use of public lands and other outdoor spaces for promoting wellness and facilitating the delivery of health care and therapeutic interventions for veterans.</content>
+                        </subparagraph>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s203/d/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><heading style="-uslm-dtd:header">Consultation.—</heading><content style="-uslm-dtd:text">The Task Force shall carry out the duties under paragraph (1) in consultation with appropriate veterans outdoor recreation groups. </content>
+                    </paragraph>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s203/e" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="e">(e) </num><heading style="-uslm-dtd:header">Reports.—</heading>
+                    <paragraph identifier="/us/sComp/116/214/tII/s203/e/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><heading style="-uslm-dtd:header">Preliminary report.—</heading><content style="-uslm-dtd:text">Not later than one year after the date on which the Task Force is established, the Chairpersons shall submit to Congress a report on the preliminary findings of the Task Force. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s203/e/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><heading style="-uslm-dtd:header">Final report.—</heading><content style="-uslm-dtd:text">Not later than one year after the date of the submission of the preliminary report under paragraph (1), the Chairpersons shall submit to Congress a report on the findings of the Task Force, which shall include the recommendations developed under subsection (d)(1)(C). </content>
+                    </paragraph>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s203/f" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="f">(f) </num><heading style="-uslm-dtd:header">Duration.—</heading><content style="-uslm-dtd:text">The Task Force shall terminate on the date that is one year after the date of the submission of the final report in subsection (e)(2). </content>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s203/g" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="g">(g) </num><heading style="-uslm-dtd:header">Nonapplicability of Federal Advisory Committee Act.—</heading><content style="-uslm-dtd:text">The Federal Advisory Committee Act (5 U.S.C. App.) shall not apply to the Task Force. </content>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s203/h" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="h">(h) </num><heading style="-uslm-dtd:header">Public Lands Defined.—</heading><content style="-uslm-dtd:text">In this section, the term “<quotedText style="-uslm-dtd:quote">public lands</quotedText>” means any recreational lands under the jurisdiction of the Federal Government or a State or local government.</content>
+                </subsection>
+            </section>
+            <section identifier="/us/sComp/116/214/tII/s204" style="-uslm-dtd:section" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="204">SEC. 204. </num><editorialNote role="uscRef" style="-uslm-dtd:usc-reference"><b>[</b><ref href="/us/usc/t38/s1710">38 U.S.C. 1710 note</ref><b>]</b> </editorialNote><heading style="-uslm-dtd:header">CONTACT OF CERTAIN VETERANS TO ENCOURAGE RECEIPT OF COMPREHENSIVE MEDICAL EXAMINATIONS. </heading>
+                <subsection identifier="/us/sComp/116/214/tII/s204/a" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="a">(a) </num><heading style="-uslm-dtd:header">Notice.—</heading><chapeau style="-uslm-dtd:text">Not later than 90 days after the date of the enactment of this Act, the Under Secretary of Health of the Department of Veterans Affairs shall seek to contact each covered veteran by mail, telephone, or email to encourage each covered veteran to receive medical examinations including the following: </chapeau>
+                    <paragraph identifier="/us/sComp/116/214/tII/s204/a/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><content style="-uslm-dtd:text">A comprehensive physical examination. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s204/a/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><content style="-uslm-dtd:text">A comprehensive mental health examination. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s204/a/3" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="3">(3) </num><content style="-uslm-dtd:text">A comprehensive eye examination if the covered veteran has not received such an examination in the year immediately preceding the date of such examination. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s204/a/4" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="4">(4) </num><content style="-uslm-dtd:text">A comprehensive audiological examination if the covered veteran has not received such an examination in the year immediately preceding the date of such examination. </content>
+                    </paragraph>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s204/b" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="b">(b) </num><heading style="-uslm-dtd:header">Examinations.—</heading>
+                    <paragraph identifier="/us/sComp/116/214/tII/s204/b/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><heading style="-uslm-dtd:header">Va health care facilities.—</heading><content style="-uslm-dtd:text">If a covered veteran elects to receive more than one examination described in subsection (a) at a health care facility of the Department of Veterans Affairs, the Under Secretary of Health shall seek to furnish all such scheduled examinations on the same day. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s204/b/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><heading style="-uslm-dtd:header">Community care.—</heading><content style="-uslm-dtd:text">Pursuant to subsection (d) or (e) of section 1703 of title 38, United States Code, a covered veteran may receive an examination described in subsection (a) from a health care provider described in subsection (c) of that section.</content>
+                    </paragraph>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s204/c" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="c">(c) </num><heading style="-uslm-dtd:header">Transportation.—</heading>
+                    <paragraph identifier="/us/sComp/116/214/tII/s204/c/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><heading style="-uslm-dtd:header">Beneficiary travel program.—</heading><content style="-uslm-dtd:text">Pursuant to section 111 of title 38, United States Code, the Secretary of Veterans Affairs may pay for a rural covered veteran to travel to a health care facility to receive an examination described in subsection (a).</content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s204/c/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><heading style="-uslm-dtd:header">Shuttle service.—</heading><content style="-uslm-dtd:text">The Under Secretary of Health shall seek to enter into agreements with non-profit organizations  to provide shuttle service to rural covered veterans for examinations described in subsection (a). </content>
+                    </paragraph>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s204/d" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="d">(d) </num><heading style="-uslm-dtd:header">Report Required.—</heading><content style="-uslm-dtd:text">Not later than 18 months after the date of the enactment of this Act, the Secretary of Veterans Affairs shall submit to Congress a report regarding how many covered veterans scheduled examinations described in subsection (a) after receiving a letter, telephone call, or email under that subsection. </content>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s204/e" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="e">(e) </num><heading style="-uslm-dtd:header">Definitions.—</heading><chapeau style="-uslm-dtd:text">In this section: </chapeau>
+                    <paragraph identifier="/us/sComp/116/214/tII/s204/e/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><chapeau style="-uslm-dtd:text">The term “<quotedText style="-uslm-dtd:quote">covered veteran</quotedText>” means a veteran who—</chapeau>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s204/e/1/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">is enrolled in the patient enrollment system of the Department of Veterans Affairs under section 1705 of title 38, United States Code; and</content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s204/e/1/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><content style="-uslm-dtd:text">has not received health care furnished or paid for by the Secretary of Veterans Affairs during the two years immediately preceding the date in subsection (a)(1). </content>
+                        </subparagraph>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s204/e/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><chapeau style="-uslm-dtd:text">The term “<quotedText style="-uslm-dtd:quote">rural covered veteran</quotedText>” means a covered veteran—</chapeau>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s204/e/2/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">who lives in an area served by the Office of Rural Health of the Department of Veterans Affairs; and </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s204/e/2/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><content style="-uslm-dtd:text">whom the Under Secretary of Health determines requires assistance to travel to a health care facility to receive an examination described in subsection (a). </content>
+                        </subparagraph>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s204/e/3" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="3">(3) </num><content style="-uslm-dtd:text">The term “<quotedText style="-uslm-dtd:quote">veteran</quotedText>” has the meaning given that term in section 101 of title 38, United States Code.</content>
+                    </paragraph>
+                </subsection>
+            </section>
+            <section identifier="/us/sComp/116/214/tII/s205" style="-uslm-dtd:section" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="205">SEC. 205. </num><editorialNote role="uscRef" style="-uslm-dtd:usc-reference"><b>[</b><ref href="/us/usc/t38/s902">38 U.S.C. 902 note</ref><b>]</b> </editorialNote><heading style="-uslm-dtd:header">POLICE CRISIS INTERVENTION TRAINING OF DEPARTMENT OF VETERANS AFFAIRS. </heading>
+                <subsection identifier="/us/sComp/116/214/tII/s205/a" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="a">(a) </num><heading style="-uslm-dtd:header">Training.—</heading><content style="-uslm-dtd:text">The Secretary of Veterans Affairs shall provide to Department police officers an annual training on the prevention of suicide among the population served by the Department police officers. </content>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s205/b" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="b">(b) </num><heading style="-uslm-dtd:header">Curriculum.—</heading><chapeau style="-uslm-dtd:text">In carrying out subsection (a), the Secretary shall update any similar training provided before the date of the enactment of this Act to ensure that the curriculum for the training addresses, at a minimum, the following: </chapeau>
+                    <paragraph identifier="/us/sComp/116/214/tII/s205/b/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><content style="-uslm-dtd:text">Effective behavioral science procedures for suicide prevention and risk mitigation. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s205/b/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><content style="-uslm-dtd:text">Crisis intervention and de-escalation skills, including through the use of interactive training. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s205/b/3" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="3">(3) </num><content style="-uslm-dtd:text">Information about mental health and substance abuse disorders. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s205/b/4" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="4">(4) </num><content style="-uslm-dtd:text">Information about local law enforcement crisis intervention teams and other resources for veterans experiencing mental health crises available by the Department of Veterans Affairs, other elements of the Federal Government, and the community in which the police officers serve. </content>
+                    </paragraph>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s205/c" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="c">(c) </num><heading style="-uslm-dtd:header">Consultation.—</heading><content style="-uslm-dtd:text">The Secretary shall ensure that the annual training provided to Department police officers at a medical facility of the Department under subsection (a) is provided in consultation with law enforcement training accreditation organizations and the mental health experts at such facility. </content>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s205/d" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="d">(d) </num><heading style="-uslm-dtd:header">Plan on Community Partnerships.—</heading><chapeau style="-uslm-dtd:text">The Secretary shall ensure that each police force of a facility of the Department develops a plan to enter into partnerships with— </chapeau>
+                    <paragraph identifier="/us/sComp/116/214/tII/s205/d/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><content style="-uslm-dtd:text">local community mental health organizations and experts, local community veterans organizations, and local community criminal justice organizations and experts; and</content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s205/d/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><content style="-uslm-dtd:text">local police departments, including by facilitating the sharing of training resources with crisis intervention teams of the local police departments. </content>
+                    </paragraph>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s205/e" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="e">(e) </num><heading style="-uslm-dtd:header">Report.—</heading><chapeau style="-uslm-dtd:text">Not later than one year after the date of the enactment of this Act, the Secretary shall submit to the Committees on Veterans’ Affairs of the House of Representatives and the Senate a report on the annual training under subsection (a), including— </chapeau>
+                    <paragraph identifier="/us/sComp/116/214/tII/s205/e/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><content style="-uslm-dtd:text">a description of the curriculum of such training; </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s205/e/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><chapeau style="-uslm-dtd:text">with respect to the year preceding the date of the report— </chapeau>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s205/e/2/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">the number of facilities of the Department that conducted such training; </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s205/e/2/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><content style="-uslm-dtd:text">the number of Department police officers who received such training; and </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tII/s205/e/2/C" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="C">(C) </num><content style="-uslm-dtd:text">any barriers to ensuring that each Department police officer receives such training; </content>
+                        </subparagraph>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s205/e/3" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="3">(3) </num><content style="-uslm-dtd:text">any recommendations to address the barriers identified under paragraph (2)(C); and </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tII/s205/e/4" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="4">(4) </num><content style="-uslm-dtd:text">the number of facilities of the Department that have entered into partnerships pursuant to subsection (d). </content>
+                    </paragraph>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tII/s205/f" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="f">(f) </num><heading style="-uslm-dtd:header">Department Police Officer Defined.—</heading><content style="-uslm-dtd:text">In this section, the term “<quotedText style="-uslm-dtd:quote">Department police officer</quotedText>” means an employee of the Department of Veterans Affairs specified in section 902(a) of title 38, United States Code.</content>
+                </subsection>
+            </section>
+        </title>
+        <title identifier="/us/sComp/116/214/tIII" style="-uslm-dtd:title" styleType="OLC">
+            <num style="-uslm-dtd:enum" value="III">TITLE III—</num><heading style="-uslm-dtd:header">IMPROVEMENT OF CARE AND SERVICES FOR WOMEN VETERANS </heading>
+            <section identifier="/us/sComp/116/214/tIII/s301" style="-uslm-dtd:section" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="301">SEC. 301. </num><heading style="-uslm-dtd:header">GAP ANALYSIS OF DEPARTMENT OF VETERANS AFFAIRS PROGRAMS THAT PROVIDE ASSISTANCE TO WOMEN VETERANS WHO ARE HOMELESS. </heading>
+                <subsection identifier="/us/sComp/116/214/tIII/s301/a" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="a">(a) </num><heading style="-uslm-dtd:header">Analysis.—</heading><content style="-uslm-dtd:text">The Secretary of Veterans Affairs shall complete an analysis of programs of the Department of Veterans Affairs that provide assistance to women veterans who are homeless or precariously housed to identify the areas in which such programs are failing to meet the needs of such women. </content>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tIII/s301/b" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="b">(b) </num><heading style="-uslm-dtd:header">Report.—</heading><content style="-uslm-dtd:text">Not later than 270 days after the date of the enactment of this Act, the Secretary shall submit to the Committees on Veterans’ Affairs of the House of Representatives and the Senate a report on the analysis completed under subsection (a). </content>
+                </subsection>
+            </section>
+            <section identifier="/us/sComp/116/214/tIII/s302" style="-uslm-dtd:section" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="302">SEC. 302. </num><editorialNote role="uscRef" style="-uslm-dtd:usc-reference"><b>[</b><ref href="/us/usc/t38/s1710">38 U.S.C. 1710 note</ref><b>]</b> </editorialNote><heading style="-uslm-dtd:header">REPORT ON LOCATIONS WHERE WOMEN VETERANS ARE USING HEALTH CARE FROM DEPARTMENT OF VETERANS AFFAIRS. </heading>
+                <subsection identifier="/us/sComp/116/214/tIII/s302/a" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="a">(a) </num><heading style="-uslm-dtd:header">Report.—</heading><content style="-uslm-dtd:text">Not later than 90 days after the date of the enactment of this Act, and annually thereafter, the Secretary of Veterans Affairs shall submit to the Committees on Veterans’ Affairs of the House of Representatives and the Senate a report on the use by women veterans of health care from the Department of Veterans Affairs. </content>
+                </subsection>
+                <subsection identifier="/us/sComp/116/214/tIII/s302/b" style="-uslm-dtd:subsection" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="b">(b) </num><heading style="-uslm-dtd:header">Elements.—</heading><chapeau style="-uslm-dtd:text">Each report required by subsection (a) shall include the following information: </chapeau>
+                    <paragraph identifier="/us/sComp/116/214/tIII/s302/b/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="1">(1) </num><content style="-uslm-dtd:text">The number of women veterans who reside in each State.</content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tIII/s302/b/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="2">(2) </num><content style="-uslm-dtd:text">The number of women veterans in each State who are enrolled in the patient enrollment system of the Department under section 1705(a) of title 38, United States Code.</content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tIII/s302/b/3" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="3">(3) </num><content style="-uslm-dtd:text">Of the women veterans who are so enrolled, the number who have received health care under the laws administered by the Secretary at least one time during the one-year period preceding the submission of the report. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tIII/s302/b/4" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="4">(4) </num><content style="-uslm-dtd:text">The number of women veterans who have been seen at each medical facility of the Department during such year, disaggregated by facility. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tIII/s302/b/5" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="5">(5) </num><chapeau style="-uslm-dtd:text">The number of appointments that women veterans have had at a medical facility of the Department during such year, disaggregated by— </chapeau>
+                        <subparagraph identifier="/us/sComp/116/214/tIII/s302/b/5/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">facility; and </content>
+                        </subparagraph>
+                        <subparagraph identifier="/us/sComp/116/214/tIII/s302/b/5/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="B">(B) </num><chapeau style="-uslm-dtd:text">appointments for— </chapeau>
+                            <clause identifier="/us/sComp/116/214/tIII/s302/b/5/B/i" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="i">(i) </num><content style="-uslm-dtd:text">primary care; </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tIII/s302/b/5/B/ii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="ii">(ii) </num><content style="-uslm-dtd:text">specialty care; and </content>
+                            </clause>
+                            <clause identifier="/us/sComp/116/214/tIII/s302/b/5/B/iii" style="-uslm-dtd:clause" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="iii">(iii) </num><content style="-uslm-dtd:text">mental health care. </content>
+                            </clause>
+                        </subparagraph>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tIII/s302/b/6" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="6">(6) </num><content style="-uslm-dtd:text">For each appointment type specified in paragraph (5)(B), the number of appointments completed in-person and the number of appointments completed through the use of telehealth. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tIII/s302/b/7" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="7">(7) </num><content style="-uslm-dtd:text">If known, an identification of the medical facility of the Department in each Veterans Integrated Service Network with the largest rate of increase in patient population of women veterans as measured by the increase in unique women veteran patient use. </content>
+                    </paragraph>
+                    <paragraph identifier="/us/sComp/116/214/tIII/s302/b/8" style="-uslm-dtd:paragraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="8">(8) </num><content style="-uslm-dtd:text">If known, an identification of the medical facility of the Department in each Veterans Integrated Service Network with the largest rate of decrease in patient population of women veterans as measured by the decrease in unique women veterans patient use. </content>
+                    </paragraph>
+                </subsection>
+            </section>
+        </title>
+    </main>
+</statuteCompilation>
