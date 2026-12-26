@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type="text/css" href="uslm.css"?><statuteCompilation xmlns="http://schemas.gpo.gov/xml/uslm" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:gpo="http://www.gpo.gov/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" style="-uslm-dtd:statute" xml:lang="en" xsi:schemaLocation="http://schemas.gpo.gov/xml/uslm https://www.govinfo.gov/schemas/xml/uslm/uslm-2.0.13.xsd">
+    <meta style="-uslm-dtd:compilation-act-form">
+        <dc:title>Safe Cloud Storage Act</dc:title>
+        <citableAsShortTitle>Safe Cloud Storage Act</citableAsShortTitle>
+        <docNumber/>
+        <currentThroughPublicLaw>119–153</currentThroughPublicLaw>
+        <dc:type>Statute Compilation</dc:type>
+        <dc:creator>United States House of Representatives</dc:creator>
+        <dc:creator>Office of the Legislative Counsel</dc:creator>
+        <dc:format>text/xml</dc:format>
+        <dc:language>EN</dc:language>
+        <dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+        <processedBy>GPO Statute Compilations USLM converter, version 20240419</processedBy>
+        <processedDate>2026-12-25</processedDate>
+        <containsShortTitle>Safe Cloud Storage Act</containsShortTitle>
+        <property role="fileId">18563</property>
+        <congress>119</congress>
+        <approvedDate>2026-12-02</approvedDate>
+    </meta>
+    <preface style="-uslm-dtd:compilation-act-form">
+        <property role="compShortTitle" style="-uslm-dtd:comp-short-title">Safe Cloud Storage Act</property>
+        <citationNote style="-uslm-dtd:public-law">[(<citableAs>Public Law 119–153</citableAs>)]</citationNote>
+        <editionNote style="-uslm-dtd:updated-through-note">[This law has not been amended]</editionNote>
+        <explanationNote style="-uslm-dtd:explanatory-note"><b>[</b>Currency: This publication is a compilation of the text of Public Law 119–153. It was last amended by the public law listed in the As Amended Through note above and below at the bottom of each page of the pdf version and reflects current law through the date of the enactment of the public law listed at https://www.govinfo.gov/app/collection/comps/<b>]</b></explanationNote>
+        <explanationNote style="-uslm-dtd:explanatory-note"><b>[</b>Note: While this publication does  not represent an official version of any Federal statute, substantial efforts have been made to ensure the accuracy of its contents. The official version of Federal law is found in the United States Statutes at Large and in the United States Code. The legal effect to be given to the Statutes at Large and the United States Code is established by statute (1 U.S.C. 112, 204).<b>]</b></explanationNote>
+    </preface>
+    <main style="-uslm-dtd:legis-body"><longTitle><docTitle style="-uslm-dtd:legis-type">AN ACT</docTitle><officialTitle style="-uslm-dtd:official-title">To limit liability for certain entities storing child sexual abuse material for law enforcement agencies, and for other purposes.</officialTitle></longTitle><enactingFormula style="-uslm-dtd:enacting-clause">Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,</enactingFormula>
+        <section identifier="/us/sComp/119/153/s1" style="-uslm-dtd:section" styleType="OLC">
+            <num style="-uslm-dtd:enum" value="1">SECTION 1. </num><editorialNote role="uscRef" style="-uslm-dtd:usc-reference"><b>[</b><ref href="/us/usc/t34/s10101">34 U.S.C. 10101 note</ref><b>]</b> </editorialNote><heading style="-uslm-dtd:header">SHORT TITLE. </heading>
+            <content class="block" style="-uslm-dtd:text">This Act may be cited as the “<shortTitle style="-uslm-dtd:quote">Safe Cloud Storage Act</shortTitle>”.</content>
+        </section>
+        <section identifier="/us/sComp/119/153/s2" style="-uslm-dtd:section" styleType="OLC">
+            <num style="-uslm-dtd:enum" value="2">SEC. 2. </num><heading style="-uslm-dtd:header">STORAGE OF CHILD PORNOGRAPHY, CHILD OBSCENITY, AND INTIMATE VISUAL DEPICTIONS OF MINORS. </heading>
+            <subsection identifier="/us/sComp/119/153/s2/a" style="-uslm-dtd:subsection" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="a">(a) </num><heading style="-uslm-dtd:header">In General.—</heading><content style="-uslm-dtd:text">Title II of the PROTECT Our Children Act of 2008 (34 U.S.C. 21101 et seq.) is amended by inserting after section 201 the following:<quotedContent style="-uslm-dtd:quoted-block">
+                <section style="-uslm-dtd:section" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="202">“SEC. 202. </num><editorialNote role="uscRef" style="-uslm-dtd:usc-reference"><b>[</b><ref href="/us/usc/t34/s21132">34 U.S.C. 21132</ref><b>]</b> </editorialNote><heading style="-uslm-dtd:header">MODERNIZING LAW ENFORCEMENT’S ABILITY TO STORE CHILD PORNOGRAPHY, CHILD OBSCENITY, AND INTIMATE VISUAL DEPICTIONS OF MINORS AND LIMITED LIABILITY FOR APPROVED VENDORS </heading>
+                    <subsection style="-uslm-dtd:subsection" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="a">“(a) </num><heading style="-uslm-dtd:header">Definitions.—</heading><chapeau style="-uslm-dtd:text">In this section:</chapeau>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="1">“(1) </num><heading style="-uslm-dtd:header">Approved vendor.—</heading><chapeau style="-uslm-dtd:text">The term ‘<quotedText style="-uslm-dtd:quote">approved vendor</quotedText>’ means a cloud service provider that—</chapeau>
+                            <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="A">“(A) </num><content style="-uslm-dtd:text">complies with the security requirements described in subsection (c); and</content>
+                            </subparagraph>
+                            <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="B">“(B) </num><chapeau style="-uslm-dtd:text">has been contractually retained by a covered agency to support the duties of such agency by—</chapeau>
+                                <clause style="-uslm-dtd:clause" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="i">“(i) </num><content style="-uslm-dtd:text">storing digital child pornography, child obscenity, or an intimate visual depiction of a minor;</content>
+                                </clause>
+                                <clause style="-uslm-dtd:clause" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="ii">“(ii) </num><content style="-uslm-dtd:text">making such child pornography, child obscenity, or intimate visual depiction of a minor available to the contracting agency, or any law enforcement or prosecutorial agency designated by the contracting agency, upon request; and</content>
+                                </clause>
+                                <clause style="-uslm-dtd:clause" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="iii">“(iii) </num><content style="-uslm-dtd:text">providing maintenance, technical and analytical assistance, and forensic tool processing support upon request by the contracting agency.</content>
+                                </clause>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="2">“(2) </num><heading style="-uslm-dtd:header">Child pornography.—</heading><content style="-uslm-dtd:text">The term ‘<quotedText style="-uslm-dtd:quote">child pornography</quotedText>’ has the meaning given that term in section 2256(8) of title 18, United States Code.</content>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="3">“(3) </num><heading style="-uslm-dtd:header">Cloud service provider.—</heading><content style="-uslm-dtd:text">The term ‘<quotedText style="-uslm-dtd:quote">cloud service provider</quotedText>’ means an organization, corporation, or entity that makes available digital storage services, including remote or cloud-based storage, and analytical and forensic tool processing support.</content>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="4">“(4) </num><heading style="-uslm-dtd:header">Covered agency.—</heading><content style="-uslm-dtd:text">The term ‘<quotedText style="-uslm-dtd:quote">covered agency</quotedText>’ means a Federal, State, Tribal, or local law enforcement or prosecutorial agency.</content>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="5">“(5) </num><heading style="-uslm-dtd:header">Intimate visual depiction of a minor.—</heading><content style="-uslm-dtd:text">The term ‘<quotedText style="-uslm-dtd:quote">intimate visual depiction of a minor</quotedText>’ means an intimate visual depiction, as defined in section 223(h) of the Communications Act of 1934 (47 U.S.C. 223(h)), including a digital forgery, of an identifiable individual who is a minor, as that term is defined in such section.</content>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="6">“(6) </num><heading style="-uslm-dtd:header">Local.—</heading><content style="-uslm-dtd:text">The term ‘<quotedText style="-uslm-dtd:quote">local</quotedText>’ means any political subdivision of a State.</content>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="7">“(7) </num><heading style="-uslm-dtd:header">State.—</heading><content style="-uslm-dtd:text">The term ‘<quotedText style="-uslm-dtd:quote">State</quotedText>’ means any of the 50 States of the United States, the District of Columbia, the Commonwealth of Puerto Rico, the Virgin Islands of the United States, Guam, American Samoa, or the Commonwealth of the Northern Mariana Islands.</content>
+                        </paragraph>
+                    </subsection>
+                    <subsection style="-uslm-dtd:subsection" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="b">“(b) </num><heading style="-uslm-dtd:header">Limited Liability for Approved Vendors.—</heading>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="1">“(1) </num><heading style="-uslm-dtd:header">Limited liability for law enforcement approved vendors.—</heading><content style="-uslm-dtd:text">Except as provided in paragraph (2), a civil claim or criminal charge may not be brought in any Federal or State court against an approved vendor relating to the approved vendor’s performance of any contractual obligation or service described in subsection (a)(1).</content>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="2">“(2) </num><heading style="-uslm-dtd:header">Intentional, reckless, or other misconduct.—</heading><chapeau style="-uslm-dtd:text">A civil claim or criminal charge may be brought in any Federal or State court against an approved vendor if the approved vendor—</chapeau>
+                            <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="A">“(A) </num><chapeau style="-uslm-dtd:text">engaged in—</chapeau>
+                                <clause style="-uslm-dtd:clause" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="i">“(i) </num><content style="-uslm-dtd:text">intentional misconduct; or</content>
+                                </clause>
+                                <clause style="-uslm-dtd:clause" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="ii">“(ii) </num><content style="-uslm-dtd:text">negligent conduct; or</content>
+                                </clause>
+                            </subparagraph>
+                            <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="B">“(B) </num><chapeau style="-uslm-dtd:text">acted, or failed to act—</chapeau>
+                                <clause style="-uslm-dtd:clause" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="i">“(i) </num><content style="-uslm-dtd:text">with actual malice;</content>
+                                </clause>
+                                <clause style="-uslm-dtd:clause" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="ii">“(ii) </num><content style="-uslm-dtd:text">with reckless disregard to a substantial risk of causing injury without legal justification; or</content>
+                                </clause>
+                                <clause style="-uslm-dtd:clause" styleType="OLC">
+                                    <num style="-uslm-dtd:enum" value="iii">“(iii) </num><content style="-uslm-dtd:text">for a purpose unrelated to the performance of any responsibility or function described in subsection (a)(1)(B).</content>
+                                </clause>
+                            </subparagraph>
+                        </paragraph>
+                    </subsection>
+                    <subsection style="-uslm-dtd:subsection" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="c">“(c) </num><heading style="-uslm-dtd:header">Vendor Cybersecurity Requirements.—</heading><chapeau style="-uslm-dtd:text">With respect to any child pornography, child obscenity, or intimate visual depiction of a minor stored, maintained, or processed by an approved vendor, such approved vendor shall—</chapeau>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="1">“(1) </num><content style="-uslm-dtd:text">secure such child pornography, child obscenity, or intimate visual depiction of a minor in a manner that is consistent with the most recent version of the Cybersecurity Framework developed by the National Institute of Standards and Technology, or any successor thereto;</content>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="2">“(2) </num><content style="-uslm-dtd:text">only access the child pornography, child obscenity, or intimate visual depiction of a minor upon consent of the covered agency contracting the service and for the purpose of providing maintenance, technical assistance, and forensic tool processing support in the cloud;</content>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="3">“(3) </num><content style="-uslm-dtd:text">minimize the number of employees that may be able to obtain access to such child pornography, child obscenity, or intimate visual depiction of a minor and maintain a list of employees who have obtained such access;</content>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="4">“(4) </num><content style="-uslm-dtd:text">employ end-to-end encryption for data storage and transfer functions, or an equivalent technological standard;</content>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="5">“(5) </num><content style="-uslm-dtd:text">undergo an independent annual cybersecurity audit to determine whether such child pornography, child obscenity, or intimate visual depiction of a minor is secured as required by paragraphs (1), (3), and (4), including by assessing compliance with the National Institute of Standards and Technology Special Publication 800-53, Revision 5 (relating to security and privacy controls for information systems and organizations) or any successor documents or revisions; and</content>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="6">“(6) </num><content style="-uslm-dtd:text">promptly address all issues identified by an audit described in paragraph (5).</content>
+                        </paragraph>
+                    </subsection>
+                    <subsection style="-uslm-dtd:subsection" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="d">“(d) </num><heading style="-uslm-dtd:header">Evidence Storage.—</heading><chapeau style="-uslm-dtd:text">Any covered agency that stores child pornography, child obscenity, or an intimate visual depiction of a minor pursuant to a contract with an approved vendor shall retain such evidence—</chapeau>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="1">“(1) </num><content style="-uslm-dtd:text">in compliance with the security policy of the Criminal Justice Information Services Division of the Federal Bureau of Investigation, or any other similar and appropriate division within the Federal Bureau of Investigation;</content>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="2">“(2) </num><content style="-uslm-dtd:text">for a period consistent with the evidence retention requirements applicable to the covered agency under the relevant Federal, State, or local law, rule of criminal procedure, or prosecutorial policy; or</content>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="3">“(3) </num><content style="-uslm-dtd:text">in the absence of such law, rule, or policy, for a period not less than the applicable statute of limitations or the duration of any sentence imposed, including the period of post-conviction review.</content>
+                        </paragraph>
+                    </subsection>
+                    <subsection style="-uslm-dtd:subsection" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="e">“(e) </num><heading style="-uslm-dtd:header">Additional Requirements for Approved Vendors.—</heading>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="1">“(1) </num><heading style="-uslm-dtd:header">Location of data.—</heading>
+                            <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="A">“(A) </num><heading style="-uslm-dtd:header">In general.—</heading><content style="-uslm-dtd:text">Except as provided in subparagraph (B), each approved vendor shall ensure that any child pornography, child obscenity, or intimate visual depiction of a minor stored pursuant to this section remains in the United States.</content>
+                            </subparagraph>
+                            <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="B">“(B) </num><heading style="-uslm-dtd:header">Exception.—</heading><content style="-uslm-dtd:text">Child pornography, child obscenity, and intimate visual depictions of a minor stored under this section may be transferred outside the United States only with the express consent of the contracting covered agency if such agency deems the transfer necessary for investigative purposes.</content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="2">“(2) </num><heading style="-uslm-dtd:header">Notification letter.—</heading>
+                            <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="A">“(A) </num><heading style="-uslm-dtd:header">In general.—</heading><content style="-uslm-dtd:text">Approved vendors shall file a notification letter with the Criminal Division of the Department of Justice not later than 30 days after entering into a contract described in subsection (a)(1)(B).</content>
+                            </subparagraph>
+                            <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="B">“(B) </num><heading style="-uslm-dtd:header">Contents.—</heading><content style="-uslm-dtd:text">The notification letter described in subparagraph (A) shall include the entity name and point of contact information of the approved vendor, the name of the contracting covered agency, the period of performance of the contract, and an acknowledgment by the approved vendor that the approved vendor will notify the Child Exploitation and Obscenity Section of the Criminal Division of the Department of Justice of any changes to the information in the letter.</content>
+                            </subparagraph>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="3">“(3) </num><heading style="-uslm-dtd:header">Breach of contract.—</heading>
+                            <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="A">“(A) </num><heading style="-uslm-dtd:header">In general.—</heading><content style="-uslm-dtd:text">If a covered agency fails to make required payment under a contract, breaches any material 
+term of such contract, or otherwise terminates such contract without establishing lawful transfer of the evidence, the approved vendor shall, not later than 30 days after the failure, breach, or termination, notify the Criminal Division of the Department of Justice in the case of a breach by a Federal agency, or the appropriate State attorney general in the case of a breach by a State or local agency.</content>
+                            </subparagraph>
+                            <subparagraph style="-uslm-dtd:subparagraph" styleType="OLC">
+                                <num style="-uslm-dtd:enum" value="B">“(B) </num><heading style="-uslm-dtd:header">Maintenance of evidence.—</heading><content style="-uslm-dtd:text">Upon making a notification under subparagraph (A), the approved vendor shall continue to preserve and maintain the integrity of the evidence until a prompt and lawful transfer of custody occurs to the Criminal Division of the Department of Justice or another Federal, State, or local law enforcement agency with jurisdiction.</content>
+                            </subparagraph>
+                        </paragraph>
+                    </subsection>
+                    <subsection style="-uslm-dtd:subsection" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="f">“(f) </num><heading style="-uslm-dtd:header">Rule of Construction.—</heading><chapeau style="-uslm-dtd:text">Nothing in this section shall be construed to—</chapeau>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="1">“(1) </num><content style="-uslm-dtd:text">limit bona fide use by the contracting covered agency of child pornography, child obscenity, or intimate visual depiction of a minor being stored by the approved vendor, which includes providing such child pornography, child obscenity, or intimate visual depiction of a minor to any other party as necessary for an investigation or prosecution;</content>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="2">“(2) </num><content style="-uslm-dtd:text">limit the obligation of the contracting covered agency to comply with a constitutional or statutory obligation, court order, or request from a victim made pursuant to section 3509(m)(3) of title 18, United States Code; or</content>
+                        </paragraph>
+                        <paragraph style="-uslm-dtd:paragraph" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="3">“(3) </num><content style="-uslm-dtd:text">authorize or require the audit, assessment, or compliance verification of a governmental entity or any system administered by a governmental entity.”</content>
+                        </paragraph>
+                    </subsection>
+                </section></quotedContent>.</content>
+            </subsection>
+            <subsection identifier="/us/sComp/119/153/s2/b" style="-uslm-dtd:subsection" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="b">(b) </num><heading style="-uslm-dtd:header">Clerical Amendment.—</heading><content style="-uslm-dtd:text">Section 1(b) of the PROTECT Our Children Act of 2008 (Public Law 110-401; 122 Stat. 4229) is amended by inserting after the item relating to section 201 the following:<quotedContent style="-uslm-dtd:quoted-block">
+                <toc style="-uslm-dtd:toc">
+                    <referenceItem role="section" style="-uslm-dtd:toc-entry"><label>“Sec. 202. Modernizing law enforcement’s ability to store child pornography, child obscenity, and intimate visual depictions of minors and limited liability for approved vendors.”</label></referenceItem>
+                </toc></quotedContent>.</content>
+            </subsection>
+        </section>
+    </main>
+</statuteCompilation>

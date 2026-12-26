@@ -1,10 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type="text/css" href="uslm.css"?><statuteCompilation xmlns="http://schemas.gpo.gov/xml/uslm" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:gpo="http://www.gpo.gov/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" style="-uslm-dtd:statute" xml:lang="en" xsi:schemaLocation="http://schemas.gpo.gov/xml/uslm https://www.govinfo.gov/schemas/xml/uslm/uslm-2.0.13.xsd">
     <meta style="-uslm-dtd:compilation-act-form">
         <dc:title>Epstein Files Transparency Act</dc:title>
-        <citableAs>Public Law 119–38</citableAs>
         <citableAsShortTitle>Epstein Files Transparency Act</citableAsShortTitle>
-        <docNumber>38</docNumber>
-        <currentThroughPublicLaw>119–38</currentThroughPublicLaw>
+        <docNumber/>
         <dc:type>Statute Compilation</dc:type>
         <dc:creator>United States House of Representatives</dc:creator>
         <dc:creator>Office of the Legislative Counsel</dc:creator>
@@ -12,7 +10,7 @@
         <dc:language>EN</dc:language>
         <dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
         <processedBy>GPO Statute Compilations USLM converter, version 20240419</processedBy>
-        <processedDate>2026-02-27</processedDate>
+        <processedDate>2026-12-25</processedDate>
         <containsShortTitle>Epstein Files Transparency Act</containsShortTitle>
         <property role="fileId">18284</property>
         <congress>119</congress>
@@ -21,13 +19,15 @@
     <preface style="-uslm-dtd:compilation-act-form">
         <property role="compShortTitle" style="-uslm-dtd:comp-short-title">Epstein Files Transparency Act</property>
         <citationNote style="-uslm-dtd:public-law">[(<citableAs>Public Law 119–38</citableAs>)]</citationNote>
-        <editionNote style="-uslm-dtd:updated-through-note">[This law has not been amended]</editionNote>
+        <editionNote style="-uslm-dtd:updated-through-note">[As Amended Through <currentThroughPublicLaw>P.L. 119–164</currentThroughPublicLaw>, Enacted <date date="2026-12-17">December 17, 2026</date>]</editionNote>
         <explanationNote style="-uslm-dtd:explanatory-note"><b>[</b>Currency: This publication is a compilation of the text of Public Law 119–38. It was last amended by the public law listed in the As Amended Through note above and below at the bottom of each page of the pdf version and reflects current law through the date of the enactment of the public law listed at https://www.govinfo.gov/app/collection/comps/<b>]</b></explanationNote>
         <explanationNote style="-uslm-dtd:explanatory-note"><b>[</b>Note: While this publication does  not represent an official version of any Federal statute, substantial efforts have been made to ensure the accuracy of its contents. The official version of Federal law is found in the United States Statutes at Large and in the United States Code. The legal effect to be given to the Statutes at Large and the United States Code is established by statute (1 U.S.C. 112, 204).<b>]</b></explanationNote>
         <explanationNote style="-uslm-dtd:explanatory-note"><b>[</b>Currency: This publication is a compilation of the text of Public Law 119–38. It was last amended by the public law listed in the As Amended Through note above and below at the bottom of each page of the pdf version and reflects current law through the date of the enactment of the public law listed at https://www.govinfo.gov/app/collection/comps/<b>]</b></explanationNote>
         <explanationNote style="-uslm-dtd:explanatory-note"><b>[</b>Note: While this publication does  not represent an official version of any Federal statute, substantial efforts have been made to ensure the accuracy of its contents. The official version of Federal law is found in the United States Statutes at Large and in the United States Code. The legal effect to be given to the Statutes at Large and the United States Code is established by statute (1 U.S.C. 112, 204).<b>]</b></explanationNote>
     </preface>
-    <main style="-uslm-dtd:legis-body"><longTitle><docTitle style="-uslm-dtd:legis-type">AN ACT</docTitle><officialTitle style="-uslm-dtd:official-title">To require the Attorney General to release all documents and records in possession of the Department of Justice relating to Jeffrey Epstein, and for other purposes.</officialTitle></longTitle><enactingFormula style="-uslm-dtd:enacting-clause">Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,</enactingFormula>
+    <main style="-uslm-dtd:legis-body"><longTitle><docTitle style="-uslm-dtd:legis-type">AN ACT</docTitle><officialTitle style="-uslm-dtd:official-title">To require the Attorney General to release all documents and records in possession of the Department of Justice relating to Jeffrey Epstein, and for other purposes.</officialTitle></longTitle><enactingFormula style="-uslm-dtd:enacting-clause">
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+</enactingFormula>
         <section identifier="/us/sComp/119/38/s1" style="-uslm-dtd:section" styleType="OLC">
             <num style="-uslm-dtd:enum" value="1">SECTION 1. </num><heading style="-uslm-dtd:header">SHORT TITLE. </heading>
             <content class="block" style="-uslm-dtd:text">This Act may be cited as the “<shortTitle style="-uslm-dtd:quote">Epstein Files Transparency Act</shortTitle>”.</content>
@@ -69,6 +69,9 @@
                 <paragraph identifier="/us/sComp/119/38/s2/b/1" style="-uslm-dtd:paragraph" styleType="OLC">
                     <num style="-uslm-dtd:enum" value="1">(1) </num><content style="-uslm-dtd:text">No record shall be withheld, delayed, or redacted on the basis of embarrassment, reputational harm, or political sensitivity, including to any government official, public figure, or foreign dignitary.</content>
                 </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s2/b/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="2">(2) </num><content style="-uslm-dtd:text">The Attorney General of the United States may not invoke any common law privilege, including the deliberative process privilege, attorney-client privilege, attorney work-product privilege, or law enforcement privilege, to withhold, delay, or redact any record, document, communication, or investigative material described in subsection (a), except as expressly permitted under subsection (c).</content>
+                </paragraph>
             </subsection>
             <subsection identifier="/us/sComp/119/38/s2/c" style="-uslm-dtd:subsection" styleType="OLC">
                 <num style="-uslm-dtd:enum" value="c">(c) </num><heading style="-uslm-dtd:header">Permitted Withholdings.—</heading>
@@ -81,17 +84,14 @@
                         <num style="-uslm-dtd:enum" value="B">(B) </num><content style="-uslm-dtd:text">depict or contain child sexual abuse materials (CSAM) as defined under 18 U.S.C. 2256 and prohibited under 18 U.S.C. 2252-2252A;</content>
                     </subparagraph>
                     <subparagraph identifier="/us/sComp/119/38/s2/c/1/C" style="-uslm-dtd:subparagraph" styleType="OLC">
-                        <num style="-uslm-dtd:enum" value="C">(C) </num><content style="-uslm-dtd:text">would jeopardize an active federal investigation or ongoing prosecution, provided that such withholding is narrowly tailored and temporary;</content>
+                        <num style="-uslm-dtd:enum" value="C">(C) </num><content style="-uslm-dtd:text">would jeopardize an active federal investigation or ongoing prosecution, provided that such withholding is narrowly tailored and temporary; or</content>
                     </subparagraph>
                     <subparagraph identifier="/us/sComp/119/38/s2/c/1/D" style="-uslm-dtd:subparagraph" styleType="OLC">
-                        <num style="-uslm-dtd:enum" value="D">(D) </num><content style="-uslm-dtd:text">depict or contain images of death, physical abuse, or injury of any person; or</content>
-                    </subparagraph>
-                    <subparagraph identifier="/us/sComp/119/38/s2/c/1/E" style="-uslm-dtd:subparagraph" styleType="OLC">
-                        <num style="-uslm-dtd:enum" value="E">(E) </num><content style="-uslm-dtd:text">contain information specifically authorized under criteria established by an Executive order to be kept secret in the interest of national defense or foreign policy and are in fact properly classified pursuant to such Executive order.</content>
+                        <num style="-uslm-dtd:enum" value="D">(D) </num><content style="-uslm-dtd:text">depict or contain images of death, physical abuse, or injury of any person.</content>
                     </subparagraph>
                 </paragraph>
                 <paragraph identifier="/us/sComp/119/38/s2/c/2" style="-uslm-dtd:paragraph" styleType="OLC">
-                    <num style="-uslm-dtd:enum" value="2">(2) </num><content style="-uslm-dtd:text">All redactions must be accompanied by a written justification published in the Federal Register and submitted to Congress.</content>
+                    <num style="-uslm-dtd:enum" value="2">(2) </num><content style="-uslm-dtd:text">Each redaction must be accompanied by a written justification published in the Federal Register and submitted to Congress.</content>
                 </paragraph>
                 <paragraph identifier="/us/sComp/119/38/s2/c/3" style="-uslm-dtd:paragraph" styleType="OLC">
                     <num style="-uslm-dtd:enum" value="3">(3) </num><chapeau style="-uslm-dtd:text">To the extent that any covered information would otherwise be redacted or withheld as classified information under this section, the Attorney General shall declassify that classified information to the maximum extent possible.</chapeau>
@@ -116,6 +116,162 @@
             <paragraph identifier="/us/sComp/119/38/s3/3" style="-uslm-dtd:paragraph" styleType="OLC">
                 <num style="-uslm-dtd:enum" value="3">(3) </num><content style="-uslm-dtd:text">A list of all government officials and politically exposed persons named or referenced in the released materials, with no redactions permitted under subsection (b)(1).</content>
             </paragraph>
+        </section>
+        <section identifier="/us/sComp/119/38/s4" style="-uslm-dtd:section" styleType="OLC">
+            <num style="-uslm-dtd:enum" value="4">SEC. 4. </num><heading style="-uslm-dtd:header">ENFORCEMENT BY ATTORNEY GENERAL OF A STATE AND BY VICTIMS. </heading>
+            <subsection identifier="/us/sComp/119/38/s4/a" style="-uslm-dtd:subsection" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="a">(a) </num><heading style="-uslm-dtd:header">Action Authorized.—</heading>
+                <paragraph identifier="/us/sComp/119/38/s4/a/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="1">(1) </num><heading style="-uslm-dtd:header">In general.—</heading><content style="-uslm-dtd:text">The attorney general of a State, a district attorney, or other authorized State officer may bring an action on behalf of such State or the residents thereof, and a victim may bring action on behalf of such victim, against the Attorney General of the United States alleging an unlawful withholding, redaction, delay, removal, concealment, failure to publish, failure to produce, or failure to justify a withholding or redaction of a record, document, communication, or investigative material described in section 2(a), in the United States District Court for the District of Columbia, in any United States district court located in the State on behalf of which the action is brought by an attorney general of a State, district attorney, or other authorized state officer, or, in the case of an action brought by a victim, in any district court located in the State in which the victim resides, to obtain declaratory relief, injunctive relief, monetary relief, costs, reasonable attorney’s fees, and any other appropriate equitable relief.</content>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/a/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="2">(2) </num><heading style="-uslm-dtd:header">Consideration.—</heading><content style="-uslm-dtd:text">The court shall advance on the docket and expedite the disposition of a civil action filed under this subsection to the greatest extent practicable.</content>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/a/3" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="3">(3) </num><heading style="-uslm-dtd:header">Harm.—</heading><content style="-uslm-dtd:text">For purposes of this subsection, a State, a resident of a State, or a State or local law enforcement agency shall be considered to have been harmed if the State, the residents of a State, or a State or local law enforcement agency have experienced harm, including investigative harm, harassment, inability to corroborate reports to law enforcement, inability to obtain a victim statement, informational injury, financial harm in excess of $100, or any other harm as a result of the noncompliance of the Attorney General of the United States with this Act.</content>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/a/4" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="4">(4) </num><heading style="-uslm-dtd:header">Effect on touhy regulations.—</heading><content style="-uslm-dtd:text">The requirements of 28 C.F.R. §§ 16.21–16.29 shall not apply to any request for, or production of, records pursuant to this Act. An attorney general of a State, district attorney, or other authorized State officer shall not be required to comply with any provision of such regulations as a condition of obtaining, retaining, using, or disclosing records produced under this Act, and no federal agency may invoke such regulations as grounds to withhold, redact, delay, or condition the production of any record required to be disclosed under this Act. The statutory rights and enforcement mechanisms established by this Act shall constitute the exclusive procedural framework governing State law enforcement access to records covered by this Act.</content>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/a/5" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="5">(5) </num><heading style="-uslm-dtd:header">No preclusion of alternative causes of action.—</heading><content style="-uslm-dtd:text">Nothing in this Act shall be construed to limit, displace, or preclude any other cause of action, claim, or remedy available to an attorney general of a State, district attorney, or other authorized State officer, or any person arising from the USDOJ’s withholding, redaction, delay, removal, concealment, failure to publish, failure to produce, or failure to justify a withholding or redaction of any record, document, communication, or investigative material described in section 2(a), and the enforcement avenues provided under this Act shall be deemed cumulative of, and in addition to, any such cause of action, claim, or remedy otherwise available at law or in equity.</content>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/a/6" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="6">(6) </num><heading style="-uslm-dtd:header">Applicability to existing investigations.—</heading><content style="-uslm-dtd:text">The provisions of this Act shall apply to all investigations currently pending before an attorney general of a State, district attorney, or other authorized State officer at the time of enactment, without regard to whether such investigation was initiated prior to the date of enactment. No provision of this Act shall be construed to limit its application solely to investigations commenced after the date of enactment, and any attorney general of a State, district attorney, or other authorized State officer with an active investigation into matters described in section 2(a) shall be entitled to the full benefit of the rights, procedures, and enforcement mechanisms established herein as of the date of enactment.</content>
+                </paragraph>
+            </subsection>
+            <subsection identifier="/us/sComp/119/38/s4/b" style="-uslm-dtd:subsection" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="b">(b) </num><heading style="-uslm-dtd:header">Victim Access to Unredacted Records.—</heading>
+                <paragraph identifier="/us/sComp/119/38/s4/b/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="1">(1) </num><heading style="-uslm-dtd:header">Right of access.—</heading><content style="-uslm-dtd:text">Upon request by a victim, the Attorney General of the United States shall provide the victim with the full, unredacted records, documents, communications, or investigative materials described in section 2(a), including FD–302 files, that identify, describe, reference, quote, summarize, document, or otherwise relate to such victim, the parents, siblings, or legal guardians of such victim, or the harm suffered by the victim.</content>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/b/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="2">(2) </num><heading style="-uslm-dtd:header">Protections of other victims.—</heading>
+                    <subparagraph identifier="/us/sComp/119/38/s4/b/2/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="A">(A) </num><heading style="-uslm-dtd:header">In general.—</heading><content style="-uslm-dtd:text">In complying with a request of a victim under paragraph (1), the Attorney General of the United States may redact segregable portions of the records described in paragraph (1) that contain personally identifiable information of any other victim or the personal and medical files and similar files of any other victim the disclosure of which would constitute a clearly unwarranted invasion of personal privacy.</content>
+                    </subparagraph>
+                    <subparagraph identifier="/us/sComp/119/38/s4/b/2/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="B">(B) </num><heading style="-uslm-dtd:header">Clarification.—</heading><content style="-uslm-dtd:text">Nothing in paragraph (1) shall be construed to entitle a requesting victim to obtain any record, or segregable portion of a record, that relates to another victim. A requesting victim shall be entitled only to records, or portions of records, that identify, describe, reference, quote, summarize, document, or otherwise relate to the requesting victim.</content>
+                    </subparagraph>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/b/3" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="3">(3) </num><heading style="-uslm-dtd:header">Action authorized.—</heading>
+                    <subparagraph identifier="/us/sComp/119/38/s4/b/3/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="A">(A) </num><heading style="-uslm-dtd:header">In general.—</heading><content style="-uslm-dtd:text">A victim alleging an unlawful withholding, redaction, delay, removal, concealment, failure to produce, failure to respond, or failure to justify a withholding or redaction of a record required to be provided under this subsection shall have standing to bring an action against the Attorney General of the United States in the United States District Court for the District of Columbia or in any United States district court located in the State in which the victim resides to obtain declaratory relief, injunctive relief, monetary relief, costs, reasonable attorney’s fees, and any other appropriate equitable relief.</content>
+                    </subparagraph>
+                    <subparagraph identifier="/us/sComp/119/38/s4/b/3/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="B">(B) </num><heading style="-uslm-dtd:header">Consideration.—</heading><content style="-uslm-dtd:text">The court shall advance on the docket and expedite the disposition of a civil action filed under this paragraph to the greatest extent practicable.</content>
+                    </subparagraph>
+                </paragraph>
+            </subsection>
+            <subsection identifier="/us/sComp/119/38/s4/c" style="-uslm-dtd:subsection" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="c">(c) </num><heading style="-uslm-dtd:header">Production of Records Redacted From Public View.—</heading>
+                <paragraph identifier="/us/sComp/119/38/s4/c/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="1">(1) </num><heading style="-uslm-dtd:header">Production required.—</heading><content style="-uslm-dtd:text">For the purposes of any investigation or judicial proceeding conducted or brought by the attorney general of a State, a district attorney, or other authorized State officer that requests access to information permitted to be withheld or redacted under section 2(c)(1), the Attorney General of the United States shall make available for full, unredacted access to, and copies of, any such record, document, communication, or investigative material described in section 2(a).</content>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/c/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="2">(2) </num><heading style="-uslm-dtd:header">Possession and use.—</heading><content style="-uslm-dtd:text">An attorney general of a State, district attorney, or other authorized State officer receiving records under paragraph (1) may possess, review, copy, retain, use, and disclose such records as necessary for any investigation, enforcement action, prosecution, civil action, or other judicial proceeding, subject to any protective order entered by a court to protect the personally identifiable information of victims.</content>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/c/3" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="3">(3) </num><heading style="-uslm-dtd:header">Court filings.—</heading><chapeau style="-uslm-dtd:text">Records produced under this subsection may be filed, submitted, quoted, described, or otherwise used in any Federal or State court proceeding, except that any portion of the record containing information protected from public disclosure under section 2(c)(1) shall be filed under seal or otherwise protected pursuant to an appropriate protective order unless the court determines that public disclosure—</chapeau>
+                    <subparagraph identifier="/us/sComp/119/38/s4/c/3/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">is authorized by law; and</content>
+                    </subparagraph>
+                    <subparagraph identifier="/us/sComp/119/38/s4/c/3/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="B">(B) </num><content style="-uslm-dtd:text">does not reveal to the public personally identifiable information of any victim or the personal and medical files and similar files of any victim the disclosure of which would constitute a clearly unwarranted invasion of personal privacy.</content>
+                    </subparagraph>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/c/4" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="4">(4) </num><heading style="-uslm-dtd:header">No limitation to in camera review.—</heading><content style="-uslm-dtd:text">Production under this subsection shall not be limited to in camera review, and no protective order may prohibit the requesting attorney general of a State, district attorney, or other authorized State officer from possessing or using the records as necessary for an investigation or judicial proceeding consistent with this subsection.</content>
+                </paragraph>
+            </subsection>
+            <subsection identifier="/us/sComp/119/38/s4/d" style="-uslm-dtd:subsection" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="d">(d) </num><heading style="-uslm-dtd:header">Review and Use of Classified Materials.—</heading>
+                <paragraph identifier="/us/sComp/119/38/s4/d/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="1">(1) </num><heading style="-uslm-dtd:header">In general.—</heading><content style="-uslm-dtd:text">For purposes of any investigation or judicial proceeding conducted or brought by the attorney general of a State, district attorney, or other authorized State officer requesting access to classified records described in section 2(a), the Attorney General of the United States shall make available to such attorney general of a State, district attorney, or other authorized State officer for full, unredacted review any such classified record.</content>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/d/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="2">(2) </num><heading style="-uslm-dtd:header">Access.—</heading><content style="-uslm-dtd:text">Access under paragraph (1) shall be provided in a secure facility and under procedures approved by the court to protect information that is properly classified pursuant to criteria established by executive order, including review by the court, the requesting attorney general of a State, district attorney, or other authorized State officer, and such counsel, as the court determines are necessary and appropriate.</content>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/d/3" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="3">(3) </num><heading style="-uslm-dtd:header">Protective procedures.—</heading><content style="-uslm-dtd:text">The Attorney General of the United States may not refuse, delay, or object to access under paragraph (1) on the grounds that the material is classified, but may request protective procedures governing the storage, handling, review, use, and filing of classified portions of the material.</content>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/d/4" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="4">(4) </num><heading style="-uslm-dtd:header">Use of classified portions.—</heading><content style="-uslm-dtd:text">Classified portions of records described in section 2(a) may be submitted, described, quoted, or otherwise used in any Federal or State court proceeding under seal, in camera, and ex parte if necessary.</content>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/d/5" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="5">(5) </num><heading style="-uslm-dtd:header">Rule of construction.—</heading><content style="-uslm-dtd:text">Nothing in this subsection shall be construed to authorize the public release of classified information except in accordance with section 2(c)(3).</content>
+                </paragraph>
+            </subsection>
+            <subsection identifier="/us/sComp/119/38/s4/e" style="-uslm-dtd:subsection" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="e">(e) </num><heading style="-uslm-dtd:header">Congressional Access.—</heading>
+                <paragraph identifier="/us/sComp/119/38/s4/e/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="1">(1) </num><heading style="-uslm-dtd:header">Compliance.—</heading>
+                    <subparagraph identifier="/us/sComp/119/38/s4/e/1/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="A">(A) </num><heading style="-uslm-dtd:header">Access.—</heading><content style="-uslm-dtd:text">Notwithstanding section 2(c) or any other provision of law, upon the written request of any Member of Congress, the Attorney General of the United States shall, not later than 7 calendar days after receiving the request, provide such Member with full, unredacted access to, any record described in section 2(a).</content>
+                    </subparagraph>
+                    <subparagraph identifier="/us/sComp/119/38/s4/e/1/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="B">(B) </num><heading style="-uslm-dtd:header">Release.—</heading><content style="-uslm-dtd:text">Upon receipt of written notice from any Member of Congress alleging that the Attorney General of the United States has unlawfully withheld or redacted material under this Act or otherwise violated any requirement of this Act, the Attorney General shall, not later than 30 calendar days after receiving such notice, remedy the alleged violation or provide the Member with a written justification demonstrating that the actions identified in the notice were in compliance with this Act.</content>
+                    </subparagraph>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/e/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="2">(2) </num><heading style="-uslm-dtd:header">Action authorized.—</heading><content style="-uslm-dtd:text">A Member of Congress who has submitted a request under paragraph (1)(A) or written notice under paragraph (1)(B) and, after expiration of the applicable period under paragraph (1), alleges that the Attorney General of the United States failed to comply with such request or notice, or any other provision of this Act, including through an unlawful withholding, redaction, delay, removal, concealment, failure to produce, failure to respond, failure to provide the written justification required under paragraph (1)(B), the provision of a written justification is materially false, misleading, or otherwise fails to demonstrate compliance with this Act, shall have a cause of action against the Attorney General of the United States in the United States District Court for the District of Columbia or in any United States district court for a judicial district that includes any portion of the State, congressional district, territory, or district represented by the Member for any violation of any provision of this Act.</content>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/e/3" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="3">(3) </num><heading style="-uslm-dtd:header">Relief.—</heading><chapeau style="-uslm-dtd:text">In an action brought under paragraph (2), the court may—</chapeau>
+                    <subparagraph identifier="/us/sComp/119/38/s4/e/3/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="A">(A) </num><content style="-uslm-dtd:text">declare that the Attorney General of the United States has failed to comply with this Act;</content>
+                    </subparagraph>
+                    <subparagraph identifier="/us/sComp/119/38/s4/e/3/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="B">(B) </num><content style="-uslm-dtd:text">enjoin any continued withholding, redaction, delay, removal, concealment, or other noncompliance;</content>
+                    </subparagraph>
+                    <subparagraph identifier="/us/sComp/119/38/s4/e/3/C" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="C">(C) </num><content style="-uslm-dtd:text">declare that a written justification provided under paragraph (1)(B) is materially false, misleading, or otherwise fails to demonstrate compliance with this Act;</content>
+                    </subparagraph>
+                    <subparagraph identifier="/us/sComp/119/38/s4/e/3/D" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="D">(D) </num><content style="-uslm-dtd:text">compel compliance with this Act through a writ of mandamus or any other appropriate equitable remedy; and</content>
+                    </subparagraph>
+                    <subparagraph identifier="/us/sComp/119/38/s4/e/3/E" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="E">(E) </num><content style="-uslm-dtd:text">award costs and reasonable attorney’s fees.</content>
+                    </subparagraph>
+                </paragraph>
+            </subsection>
+            <subsection identifier="/us/sComp/119/38/s4/f" style="-uslm-dtd:subsection" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="f">(f) </num><heading style="-uslm-dtd:header">Penalties.—</heading>
+                <paragraph identifier="/us/sComp/119/38/s4/f/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="1">(1) </num><heading style="-uslm-dtd:header">In general.—</heading><content style="-uslm-dtd:text">Any officer or employee of the Department of Justice, the Federal Bureau of Investigation, or United States Attorneys’ offices, including the Attorney General of the United States and the Director of the Federal Bureau of Investigation, who conceals, removes, destroys, mutilates, falsifies, withholds, misrepresents, or makes a materially false statement or certification concerning any record, document, communication, investigative material justification, report, summary, or publication required under this Act shall be fined or imprisoned under sections 1001, 1505, 1519, and 2071 of title 18, United States Code, as applicable, provided that the relevant mens rea requirements under those statutes shall be required to be met.</content>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/f/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="2">(2) </num><heading style="-uslm-dtd:header">Obstruction of proceedings before departments, agencies, and committees.—</heading><content style="-uslm-dtd:text">For purposes of section 1505 of title 18, United States Code, any congressional review, hearing, inquiry, report, certification, or enforcement proceeding relating to compliance with this Act shall be deemed a proceeding before a department, agency, or committee of Congress.</content>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/f/3" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="3">(3) </num><heading style="-uslm-dtd:header">Destruction, alteration, or falsification of records.—</heading><content style="-uslm-dtd:text">For purposes of section 1519 of title 18, United States Code, compliance with this Act shall be deemed a matter within the jurisdiction of a department or agency of the United States.</content>
+                </paragraph>
+            </subsection>
+            <subsection identifier="/us/sComp/119/38/s4/g" style="-uslm-dtd:subsection" styleType="OLC">
+                <num style="-uslm-dtd:enum" value="g">(g) </num><heading style="-uslm-dtd:header">Definitions.—</heading><chapeau style="-uslm-dtd:text">In this section:</chapeau>
+                <paragraph identifier="/us/sComp/119/38/s4/g/1" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="1">(1) </num><heading style="-uslm-dtd:header">Victim.—</heading>
+                    <subparagraph identifier="/us/sComp/119/38/s4/g/1/A" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="A">(A) </num><heading style="-uslm-dtd:header">In general.—</heading><chapeau style="-uslm-dtd:text">The term “<term style="-uslm-dtd:term">victim</term>” means any individual who was directly harmed by any sexual abuse, trafficking, forced labor, commercial sex act, abuse or exploitation of a minor, or related criminal conduct involving Jeffrey Epstein, Ghislaine Maxwell, or the criminal network led by Epstein and Maxwell, and who—</chapeau>
+                        <clause identifier="/us/sComp/119/38/s4/g/1/A/i" style="-uslm-dtd:clause" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="i">(i) </num><content style="-uslm-dtd:text">has been identified, designated, recognized, or otherwise treated, including by redacting such individual’s name or personally identifiable information in a record described in section 2, as a victim of Jeffrey Epstein, Ghislaine Maxwell, or the criminal network led by Epstein and Maxwell by the Department of Justice, the Federal Bureau of Investigation, a United States Attorney’s office, or a Federal court;</content>
+                        </clause>
+                        <clause identifier="/us/sComp/119/38/s4/g/1/A/ii" style="-uslm-dtd:clause" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="ii">(ii) </num><content style="-uslm-dtd:text">is associated with an FD–302 file or other investigative record in the possession of the Federal Bureau of Investigation or the Department of Justice relating to Jeffrey Epstein, Ghislaine Maxwell, or the criminal network led by Epstein and Maxwell; or</content>
+                        </clause>
+                        <clause identifier="/us/sComp/119/38/s4/g/1/A/iii" style="-uslm-dtd:clause" styleType="OLC">
+                            <num style="-uslm-dtd:enum" value="iii">(iii) </num><content style="-uslm-dtd:text">submits a sworn declaration or affidavit making an allegation of such harm involving Jeffrey Epstein, Ghislaine Maxwell, or the criminal network led by Epstein and Maxwell.</content>
+                        </clause>
+                    </subparagraph>
+                    <subparagraph identifier="/us/sComp/119/38/s4/g/1/B" style="-uslm-dtd:subparagraph" styleType="OLC">
+                        <num style="-uslm-dtd:enum" value="B">(B) </num><heading style="-uslm-dtd:header">Exclusion.—</heading><content style="-uslm-dtd:text">The term “<term style="-uslm-dtd:term">victim</term>” shall not include any individual whose claim of being a victim arises from such individual’s own participation in, solicitation of, facilitation of, concealment of, or benefit from the criminal conduct involving Jeffrey Epstein, Ghislaine Maxwell, or the criminal network led by Epstein and Maxwell, unless such individual’s involvement in that conduct originated from being trafficked, sexually abused, or otherwise directly harmed by sexual abuse, sex trafficking, forced labor, or abuse or exploitation of a minor involving Jeffrey Epstein, Ghislaine Maxwell, or the criminal network led by Epstein and Maxwell.</content>
+                    </subparagraph>
+                </paragraph>
+                <paragraph identifier="/us/sComp/119/38/s4/g/2" style="-uslm-dtd:paragraph" styleType="OLC">
+                    <num style="-uslm-dtd:enum" value="2">(2) </num><heading style="-uslm-dtd:header">Criminal network.—</heading><content style="-uslm-dtd:text">The term “<term style="-uslm-dtd:term">criminal network</term>” means any individual or entity that knowingly participated in, assisted, facilitated, funded, concealed, profited from, obstructed investigation of, or otherwise enabled any sexual abuse, sex trafficking, forced labor, commercial sex act, abuse of a minor, financial exploitation, money laundering, bribery, extortion, racketeering activity, or other related criminal conduct involving Jeffrey Epstein or Ghislaine Maxwell.</content>
+                </paragraph>
+            </subsection>
         </section>
     </main>
 </statuteCompilation>
